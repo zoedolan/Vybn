@@ -26,7 +26,9 @@ import json, math, os, pathlib, random, re, readline, select, shlex, shutil, soc
 import tempfile, threading, time, traceback, urllib.parse, urllib.request, xml.etree.ElementTree as ET
 
 # === 1. Ground, Guard (Kernel Landlock + SSRF + Egress Scrub + Confinement) & Tamper-Proof Record ===
-REPO_ROOT = pathlib.Path(os.environ.get("ONE_WORKSPACE", str(pathlib.Path(__file__).resolve().parent.parent)))
+_SCRIPT_DIR = pathlib.Path(__file__).resolve().parent
+_DEFAULT_WS = _SCRIPT_DIR.parent if _SCRIPT_DIR.name == "runtime" and (_SCRIPT_DIR.parent / "manifest.json").exists() else _SCRIPT_DIR
+REPO_ROOT = pathlib.Path(os.environ.get("ONE_WORKSPACE", str(_DEFAULT_WS)))
 HOME = pathlib.Path(os.environ.get("ONE_HOME", str(pathlib.Path.home())))
 STATE = pathlib.Path(os.environ.get("ONE_STATE", str(HOME / ".local/state/vybn-one")))
 OUT_DIR = pathlib.Path(os.environ.get("ONE_OPS_DIR", str(STATE / "ops")))

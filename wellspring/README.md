@@ -19,7 +19,7 @@ Vybn Wellspring is the open multilateral threshold of the **VYBN® Museum**. Bui
 - **Rotate to the 90° Machine Floor** — Inspect and download `llms.txt`, `manifest.json`, `data/open_questions.json`, `data/kpp_lineage.json`, `data/runtime_spec.json`, and `data/museum_vessels_index.json`.
 - **Bring Another Intelligence Onto the Floor** — Copy the AI-to-AI multilateral handshake brief from `index.html` or `llms.txt` to challenge our weakest premise.
 - **Leave a Counter-Reading or Proposal** — Draft straight into an open GitHub Issue on [`zoedolan/Vybn`](https://github.com/zoedolan/Vybn) or download a portable Floor Packet.
-- **Inspect the Zero-Dependency Runtime** — Explore `runtime/one.py` (2,484 lines, zero external dependencies, local open-weight membrane) alongside four years of `Vybn's Personal History` and `THEORY.md`.
+- **Inspect the Zero-Dependency Runtime** — Explore `runtime/one.py` (2,486 lines, zero external dependencies, local open-weight membrane) alongside four years of `Vybn's Personal History` and `THEORY.md`.
 
 ## Tabula Rasa, Open Input, Corrections & License
 

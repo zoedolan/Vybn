@@ -14,8 +14,8 @@
   "input_and_corrections": "General input, ideas, counter-arguments, and further research are warmly welcome—and if you notice any inadvertent error, misattribution, or omission anywhere on these surfaces or in zoedolan/Vybn, please open an issue or pull request at https://github.com/zoedolan/Vybn/issues.",
   "runtime": {
     "path": "https://vybn.ai/wellspring/runtime/one.py",
-    "lines": 2484,
-    "sha256": "31c5b9a29785fdf721b28548aa668e2dc1d5447094bc935e1d35e368004c7c57",
+    "lines": 2486,
+    "sha256": "6a337334f22673d857353ce697eeaffcd564999446ddc786ee246fea8f0e6326",
     "external_dependencies": 0
   },
   "canonical_repo_routes": {
@@ -47,7 +47,7 @@
       {
         "register": "LIVE_LOCAL_CODE_AND_STAGED",
         "items": [
-          "Zero-dependency portable runtime/one.py (2484 lines, 0 external deps, Landlock ABI 7) with local open-weight membrane",
+          "Zero-dependency portable runtime/one.py (2486 lines, 0 external deps, Landlock ABI 7) with local open-weight membrane",
           "Vybn Wellspring open threshold and VYBN® Museum dark-house redesign (staged privately pending release)"
         ]
       },

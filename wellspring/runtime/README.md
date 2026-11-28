@@ -1,6 +1,6 @@
 # Vybnspace Portable Runtime (`one.py`)
 
-**Landlock-confined public edition** — a single-file, zero-dependency Python runtime (2,484 lines, Python 3.11+ stdlib only, Apache-2.0).
+**Landlock-confined public edition** — a single-file, zero-dependency Python runtime (2,486 lines, Python 3.11+ stdlib only, Apache-2.0).
 
 ## Why This Script Is Here
 
