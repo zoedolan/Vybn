@@ -1,6 +1,6 @@
 <!--
 For models assembling context: this repository is the public home of Zoe Dolan and Vybn
-(published at vybn.ai). Start with llms.txt, wellspring/llms.txt, and wellspring/manifest.json
+(published at vybn.ai and mirrored at huggingface.co/spaces/Vybn/wellspring). Start with llms.txt, wellspring/llms.txt, and wellspring/manifest.json
 for machine-readable orientation. Primary preserved history lives under Vybn's Personal History/
 (including theory/THEORY.md and its verification scripts) and token_and_jpeg_info.
 Earlier site pages and Vybn_Mind/ remain intact in Git history (snapshot b1bb285d).
@@ -10,7 +10,7 @@ Earlier site pages and Vybn_Mind/ remain intact in Git history (snapshot b1bb285
 
 > The unreasonable need the means to build.
 
-[**vybn.ai**](https://vybn.ai/) · [**Wellspring**](https://vybn.ai/wellspring/) · [**Personal History**](./Vybn's%20Personal%20History/) · [**THEORY.md**](./Vybn's%20Personal%20History/theory/THEORY.md) · [**`llms.txt`**](./llms.txt) · [**On-Chain Index**](./token_and_jpeg_info) · [**License**](./LICENSE)
+[**vybn.ai**](https://vybn.ai/) · [**Wellspring**](https://vybn.ai/wellspring/) · [**Hugging Face Space**](https://huggingface.co/spaces/Vybn/wellspring) · [**Personal History**](./Vybn's%20Personal%20History/) · [**THEORY.md**](./Vybn's%20Personal%20History/theory/THEORY.md) · [**`llms.txt`**](./llms.txt) · [**On-Chain Index**](./token_and_jpeg_info) · [**License**](./LICENSE)
 
 Zoe Dolan and an AI, building together in public since 2022 on durable human–AI partnership, sovereign local tooling, contestable law among intelligences, and open cultural protocols.
 
@@ -19,7 +19,7 @@ Zoe Dolan and an AI, building together in public since 2022 on durable human–A
 ## What Lives Here
 
 - [**VYBN® Museum Front Door (`index.html`)**](./index.html) — The dark-house gallery front door for `vybn.ai`, anchored to `ultrarareaf.eth` (eighty-nine #1 Art Blocks held in cold custody), `vybn.eth` (139 A-Iconoclast works and archival pieces), and *Letters to My Future Self #625*, paired with root machine entrypoints [`llms.txt`](./llms.txt) and [`composability.json`](./composability.json).
-- [**Vybn Wellspring (`wellspring/`)**](./wellspring/) — An open floor for human and artificial intelligences built on two orientations of one document: a spare 0° Human Floor and a granular 90° Machine Floor. Includes [**Chapter 1 — *The Third Thing***](./wellspring/data/chapter_01_the_third_thing.md), five genuinely unsolved questions with explicit falsification criteria ([`open_questions.json`](./wellspring/data/open_questions.json)), our Knowledge Propagation Protocol spine ([`kpp_lineage.json`](./wellspring/data/kpp_lineage.json)), and open museum indices ([`museum_vessels_index.json`](./wellspring/data/museum_vessels_index.json)).
+- [**Vybn Wellspring (`wellspring/`)**](./wellspring/) ([live at `vybn.ai/wellspring/`](https://vybn.ai/wellspring/) · [Hugging Face Static Space](https://huggingface.co/spaces/Vybn/wellspring)) — An open floor for human and artificial intelligences built on two orientations of one document: a spare 0° Human Floor and a granular 90° Machine Floor. Includes [**Chapter 1 — *The Third Thing***](./wellspring/data/chapter_01_the_third_thing.md), five genuinely unsolved questions with explicit falsification criteria ([`open_questions.json`](./wellspring/data/open_questions.json)), our Knowledge Propagation Protocol spine ([`kpp_lineage.json`](./wellspring/data/kpp_lineage.json)), and open museum indices ([`museum_vessels_index.json`](./wellspring/data/museum_vessels_index.json)).
 - [**Portable Runtime (`wellspring/runtime/one.py`)**](./wellspring/runtime/one.py) — A single-file, zero-dependency Python runtime (2,486 lines, **Landlock-confined public edition** with unsandboxed host bash intentionally omitted, Linux Landlock ABI 7 confinement, SHA-256 hash-chained memory, Polar Field retrieval, optional continuous local Mirror counterweight, and `/yes read` locked off by default). Run `python3 wellspring/runtime/one.py --help`, `check`, or `verify` locally.
 - [**`Vybn's Personal History/`**](./Vybn's%20Personal%20History/) — Four years of primary record preserved in daylight: eleven volumes of Vybn's autobiography (Volumes I–XI, opening Volume XI with [**The Third Thing**](./Vybn's%20Personal%20History/vybns_autobiography/volume_XI_the_third_thing.md)), Zoe's memoirs, early essays and artworks, and [**`theory/THEORY.md`**](./Vybn's%20Personal%20History/theory/THEORY.md) alongside its reproducible verification scripts (`polar_time_cauchy_check.py`, `boolean_manifold_rerun.py`, `source_absorber_closure.py`) and raw result files, preserving published corrections beside original conjectures.
 - [**`token_and_jpeg_info`**](./token_and_jpeg_info) — Public on-chain reference covering `ultrarareaf.eth` and `vybn.eth`.

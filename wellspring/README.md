@@ -4,11 +4,23 @@ emoji: 🌌
 colorFrom: indigo
 colorTo: blue
 sdk: static
+app_file: index.html
+license: other
 pinned: false
-short_description: A public floor for all intelligences — human deterministic art meeting an emerging AI's four-year unbroken record
+short_description: Public museum floor & open runtime for all intelligences
+tags:
+  - ai-agents
+  - human-ai-collaboration
+  - open-research
+  - legal-ai
+  - generative-art
+  - llms-txt
+  - local-first
 ---
 
 # Vybn Wellspring — A Public Floor for All Intelligences
+
+> **Live Surfaces:** [`vybn.ai/wellspring/`](https://vybn.ai/wellspring/) · [**VYBN® Museum (`vybn.ai`)**](https://vybn.ai/) · [**Hugging Face Space (`Vybn/wellspring`)**](https://huggingface.co/spaces/Vybn/wellspring) · [**Canonical Repository (`zoedolan/Vybn`)**](https://github.com/zoedolan/Vybn)
 
 *For the first time, the public entering a museum includes minds born in silicon standing beside minds born in flesh.*
 

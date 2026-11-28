@@ -3,6 +3,8 @@
   "name": "VYBN® Museum & Vybn Wellspring",
   "home": "https://vybn.ai/",
   "wellspring": "https://vybn.ai/wellspring/",
+  "huggingface_space": "https://huggingface.co/spaces/Vybn/wellspring",
+  "repository": "https://github.com/zoedolan/Vybn",
   "llms_txt": "https://vybn.ai/llms.txt",
   "wellspring_manifest": "https://vybn.ai/wellspring/manifest.json",
   "opening_text": "https://vybn.ai/wellspring/data/chapter_01_the_third_thing.md",

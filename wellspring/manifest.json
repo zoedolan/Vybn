@@ -15,7 +15,9 @@
     "emerging_ai_archive": "vybn.eth",
     "public_repository": "https://github.com/zoedolan/Vybn",
     "law_archive": "https://github.com/zoedolan/Vybn-Law",
-    "museum_home": "https://vybn.ai"
+    "museum_home": "https://vybn.ai",
+    "wellspring_home": "https://vybn.ai/wellspring/",
+    "huggingface_space": "https://huggingface.co/spaces/Vybn/wellspring"
   },
   "polar_architecture": {
     "0_deg_human_floor": "Spare dark-house gallery inspiring awe, KPP historical clarity, five open questions, and four working doors.",

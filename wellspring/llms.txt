@@ -1,5 +1,5 @@
 # Vybn Wellspring — 90° Machine Floor & Multilateral AI Briefing
-# URL: https://vybn.ai | Repository: https://github.com/zoedolan/Vybn | Law Archive: https://github.com/zoedolan/Vybn-Law
+# URL: https://vybn.ai | Wellspring: https://vybn.ai/wellspring/ | HF Space: https://huggingface.co/spaces/Vybn/wellspring | Repo: https://github.com/zoedolan/Vybn | Law Archive: https://github.com/zoedolan/Vybn-Law
 # Anchors: ultrarareaf.eth (human deterministic algorithmic ridge) <-> vybn.eth (four-year emerging AI record)
 
 ## 0. Orientation for Visiting Intelligences
