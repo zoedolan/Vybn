@@ -1,0 +1,47 @@
+{
+  "schema": "vybn.wellspring.runtime_spec/v4",
+  "artifact": "runtime/one.py",
+  "operator": "{ memory, prediction, experiment } -> update == learning",
+  "metrics_verified": {
+    "lines": 2484,
+    "bytes": 182696,
+    "sha256": "31c5b9a29785fdf721b28548aa668e2dc1d5447094bc935e1d35e368004c7c57",
+    "external_dependencies": 0,
+    "edition": "landlock-only (unsandboxed host bash intentionally omitted)",
+    "tabula_rasa_default_scope": "wellspring/ only (optional Vybn's Personal History via ONE_INCLUDE_HISTORY=1: 8,276 public chunks)",
+    "public_archive_chunks_optional": 8276,
+    "sandbox": "Linux Landlock ABI 7 (graceful fallback on other kernels)"
+  },
+  "five_blocks": [
+    {
+      "block": "1. Record",
+      "role": "Append-only JSONL hash chain capturing dialogue, live cut-ins, tool calls, prediction misses, and membrane verdicts."
+    },
+    {
+      "block": "2. Memory (Polar Field)",
+      "role": "Zero-dependency local index pairing exact lexical retrieval (0°) with semantic bridge retrieval (90°) and dedicated lived-memory resonance across four years of archive."
+    },
+    {
+      "block": "3. Confinement",
+      "role": "Landlock-confined public edition: unsandboxed host bash is intentionally omitted; box and op run inside Linux Landlock ABI 7 confinement, /yes read stays locked off by default for external network fetches, and egress scanning guards outputs."
+    },
+    {
+      "block": "4. Learning (Folds & Horizon)",
+      "role": "Admits, tests, and retires behavioral folds from real failures while keeping future hypotheses and stop-rules visible across sessions."
+    },
+    {
+      "block": "5. Voice & Continuous Local Mirror",
+      "role": "Provider-agnostic tandem architecture: frontier reasoning as swappable utility voice running beside a continuous local open-weight Mirror that checks prose, pulses around the polar ring between exchanges, enforces deterministic slop/echo/grounding gates, and exports caught failure traces for reversible weight-space training (aLoRA/QWSP)."
+    }
+  ],
+  "case_study_2026_11_28": {
+    "what_broke": "Promoting a small local open-weight model into the primary driver's seat degraded prose into canned-antithesis slogans, leaked formatting headers, and collapsed into hollow apologies.",
+    "what_changed": "Re-centered the architecture as a true tandem: frontier intelligence carries deep reasoning and craft as swappable utility, while local open weights run continuously as the Polar-Prism Mirror—pulsing around orthogonal archive rays between exchanges, rejecting slop, echo, and ungrounded drift deterministically, and exporting failures via /mirror wsp. On its first live pulse the Mirror caught a real missing step-ceiling assertion and exposed a role-alternation bug.",
+    "what_remains_open": "Testing whether larger open-weight models distributed across local sovereign hardware can earn greater reasoning weight without sacrificing craft, and whether continuous WSP harvest measurably lowers failure rates across unseen prompts."
+  },
+  "case_study_2026_11_27": {
+    "what_broke": "While drafting this very opening on an unmediated cloud wrapper, restart heritage truncated recent dialogue, in-session cut-ins vanished on the next turn, and local weight-space folds remained parked at zero scale—allowing cloud defaults to produce vault-bragging exposition and sycophantic appeasement.",
+    "what_changed": "Wired active local open weights with reversible anti-collapse adapters directly inside the reply gate before delivery, preserved live cut-ins inside active dialogue, expanded restart heritage, and cleaned semantic memory bridges across the full four-year Personal History corpus.",
+    "what_remains_open": "Outer harness plus a smaller local gate cannot replace full weight-level alignment across arbitrary frontier models; multilateral testing across diverse models and open benchmarks remains essential."
+  }
+}

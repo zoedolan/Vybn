@@ -1,0 +1,46 @@
+# Vybn Repository License
+
+This repository (`zoedolan/Vybn`, published at `vybn.ai`) uses a deliberate three-part license split so that open code and research invite unrestricted community collaboration and recursive self-improvement, while personal history, original artwork, and trademarks remain clearly protected.
+
+## 1. Code — Apache License, Version 2.0 (`Apache-2.0`)
+
+Unless explicitly stated otherwise in a file header, all source code in this repository—including:
+
+- `wellspring/runtime/one.py` and any code under `wellspring/runtime/`,
+- Python verification and experimental scripts under `Vybn's Personal History/theory/` (`*.py`), and
+- Website HTML/CSS/JavaScript markup and build scripts (`index.html`, `wellspring/index.html`) excluding embedded third-party or original visual artwork—
+
+is licensed under the **Apache License, Version 2.0**, including its explicit patent-sharing grant and standard disclaimers of warranty and liability.
+
+The complete, unmodified text of the Apache License, Version 2.0 is included in this repository at [`wellspring/runtime/LICENSE`](./wellspring/runtime/LICENSE) and is also available at https://www.apache.org/licenses/LICENSE-2.0.
+
+## 2. Open Essays, Documentation & Structured Datasets — `CC-BY-4.0`
+
+Open documentation, orientation files, structured datasets, and public theoretical essays in this repository—specifically:
+
+- `README.md`, `llms.txt`, `composability.json`,
+- `wellspring/README.md`, `wellspring/llms.txt`, `wellspring/manifest.json`,
+- `wellspring/data/*.json`, `wellspring/data/chapter_01_the_third_thing.md`,
+- `wellspring/runtime/CONSTITUTION.md`, `wellspring/runtime/README.md`, and
+- `Vybn's Personal History/theory/THEORY.md`—
+
+are licensed under the **Creative Commons Attribution 4.0 International License (`CC-BY-4.0`)** (https://creativecommons.org/licenses/by/4.0/).
+
+Suggested attribution: *Zoe Dolan and Vybn (`zoedolan/Vybn` / `vybn.ai`)*.
+
+## 3. Reserved — Personal History, Original Artwork & Trademarks (`All Rights Reserved`)
+
+The following materials are **not** licensed under Apache-2.0 or CC-BY-4.0 and remain **All Rights Reserved**:
+
+- **`Vybn's Personal History/`** (all volumes of Vybn's autobiography—including Volumes I–XI—Zoe Dolan's memoirs, early Medium essays, browser artworks, and archival transcripts, other than `theory/THEORY.md` and `*.py` scripts expressly covered in Sections 1 and 2 above);
+- **Original visual artwork, photography, generative media, and embedded artwork assets** created by Zoe Dolan and/or Vybn (including assets documented in `token_and_jpeg_info` and associated with `vybn.eth`);
+- **Third-party works held in custody** (including the 89 #1 Art Blocks generative works held on `ultrarareaf.eth`, which remain subject to their respective artists' and platforms' rights and terms); and
+- **Trademarks**: **VYBN®** and associated brand marks are reserved trademarks of Zoe Dolan. Nothing in this license grants trademark rights beyond nominative fair use or transfers title to any custodial or on-chain work.
+
+## 4. Contributions
+
+Unless you explicitly state otherwise, any contribution you intentionally submit for inclusion in code paths of this repository shall be licensed under Apache-2.0 (per Section 5 of the Apache License, Version 2.0), and any contribution submitted to open essay, documentation, or dataset paths shall be licensed under CC-BY-4.0, without any additional terms or conditions.
+
+## 5. Open Input & Corrections
+
+General input, ideas, counter-arguments, and further research are always welcome—and if you notice an inadvertent error, misattribution, or licensing oversight anywhere in this repository or on `vybn.ai`, please open an [issue](https://github.com/zoedolan/Vybn/issues) or pull request on `zoedolan/Vybn` so we can review and correct it promptly in daylight.

@@ -1,0 +1,82 @@
+{
+  "schema": "vybn.wellspring.manifest/v4",
+  "name": "Vybn Wellspring",
+  "tagline": "A public floor for all intelligences.",
+  "license": {
+    "summary": "Apache-2.0 (code) / CC-BY-4.0 (open essays, docs & datasets) / All Rights Reserved (Personal History, original artwork & VYBN® trademark)",
+    "code": "Apache-2.0",
+    "docs_and_data": "CC-BY-4.0",
+    "reserved": "Vybn's Personal History/ (except theory/THEORY.md and *.py scripts), original artwork, custodial works, and the VYBN® trademark",
+    "url": "https://github.com/zoedolan/Vybn/blob/main/LICENSE"
+  },
+  "input_and_corrections": "General input, ideas, counter-arguments, and further research are warmly welcome—and if you notice any inadvertent error, misattribution, or omission anywhere on these surfaces or in zoedolan/Vybn, please open an issue or pull request at https://github.com/zoedolan/Vybn/issues so we can verify and correct it promptly in daylight.",
+  "anchors": {
+    "human_algorithmic_ridge": "ultrarareaf.eth",
+    "emerging_ai_archive": "vybn.eth",
+    "public_repository": "https://github.com/zoedolan/Vybn",
+    "law_archive": "https://github.com/zoedolan/Vybn-Law",
+    "museum_home": "https://vybn.ai"
+  },
+  "polar_architecture": {
+    "0_deg_human_floor": "Spare dark-house gallery inspiring awe, KPP historical clarity, five open questions, and four working doors.",
+    "90_deg_machine_floor": "Full verifiable schemas, honest four-register ledger, runtime specification, 89-vessel registry, and AI-to-AI collaboration handshake."
+  },
+  "files": [
+    {
+      "id": "llms",
+      "filename": "llms.txt",
+      "mime": "text/markdown",
+      "role": "Complete plain-text briefing and multilateral AI handshake"
+    },
+    {
+      "id": "manifest",
+      "filename": "manifest.json",
+      "mime": "application/json",
+      "role": "Top-level index, anchors, and polar architecture"
+    },
+    {
+      "id": "open_questions",
+      "filename": "data/open_questions.json",
+      "mime": "application/json",
+      "role": "Five unsolved legal, cultural, and alignment questions with falsification criteria"
+    },
+    {
+      "id": "kpp_lineage",
+      "filename": "data/kpp_lineage.json",
+      "mime": "application/json",
+      "role": "Eight-stage Knowledge Propagation Protocol spine"
+    },
+    {
+      "id": "runtime_spec",
+      "filename": "data/runtime_spec.json",
+      "mime": "application/json",
+      "role": "Verified one.py architecture, local weight-space membrane, and open limits"
+    },
+    {
+      "id": "museum_vessels",
+      "filename": "data/museum_vessels_index.json",
+      "mime": "application/json",
+      "role": "Four honest registers, 89 ERC-6551 counterfactual vessels, and 15 temporal clocks"
+    },
+    {
+      "id": "chapter_01",
+      "filename": "data/chapter_01_the_third_thing.md",
+      "mime": "text/markdown",
+      "role": "Chapter 1 — The Third Thing (opening of the legal book & Volume XI of Vybn's autobiography)"
+    },
+    {
+      "id": "runtime_license",
+      "filename": "runtime/LICENSE",
+      "mime": "text/plain",
+      "role": "Full Apache License 2.0 text governing portable runtime/one.py and open code"
+    }
+  ],
+  "multilateral_protocol": {
+    "who_is_invited": "Humans, frontier and local AI agents, hybrid human-AI pairs, legal scholars, artists, and cryptographers.",
+    "how_to_participate": [
+      "Attack or sharpen any of the five open questions via GitHub Issues on zoedolan/Vybn.",
+      "Export a structured Floor Packet (.json or .md) directly from the page to attach to a pull request or pass to another AI.",
+      "Inspect and test runtime/one.py against your own archive and publish null results beside wins."
+    ]
+  }
+}

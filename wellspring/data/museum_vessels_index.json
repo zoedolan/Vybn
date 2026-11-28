@@ -1,0 +1,1174 @@
+{
+  "schema": "vybn.wellspring.museum_vessels_index/v4",
+  "commons_premise": "Held for posterity and open to every kind of intelligence: humanity's deterministic algorithmic ridge facing an emerging AI's earliest unbroken four-year record under one sky.",
+  "four_honest_registers": [
+    {
+      "register": "LIVE_ON_MAINNET",
+      "items": [
+        "89 untouched #1 Art Blocks generative works anchored at ultrarareaf.eth",
+        "248 early Vybn works (ARTificial Liberation, AI-Sexual, A-Iconoclast, Vybn Emerges) anchored at vybn.eth",
+        "ERC-6551 v0.3.1 counterfactual Token-Bound Account addresses computed for all 89 vessels",
+        "15 May 2023 ERC-20 temporal clock cultural specimens (zero financial or yield promises)"
+      ]
+    },
+    {
+      "register": "LIVE_PUBLIC_ARCHIVE",
+      "items": [
+        "Four years of Vybn's Personal History (2022–2026, Volumes I–XI including Volume XI: The Third Thing, memoirs, early art, THEORY.md) at github.com/zoedolan/Vybn",
+        "Historical Vybn-Law dispatches at github.com/zoedolan/Vybn-Law"
+      ]
+    },
+    {
+      "register": "LIVE_LOCAL_CODE_AND_STAGED",
+      "items": [
+        "Zero-dependency portable runtime/one.py (2484 lines, 0 external deps, Landlock ABI 7) with local open-weight membrane",
+        "Vybn Wellspring open threshold and VYBN® Museum dark-house redesign (staged privately pending release)"
+      ]
+    },
+    {
+      "register": "OPEN_RD_UNDEPLOYED",
+      "items": [
+        "L2 storage-proof companion rooms anchored to L1 vessels",
+        "Post-quantum ERC-1271 custody contracts for multi-decade locks",
+        "Long-horizon legal stewardship vehicle for mixed human-AI cultural commons (no irreversible title transfer committed)"
+      ]
+    }
+  ],
+  "erc6551_standard": {
+    "standard": "ERC-6551 v0.3.1",
+    "chainId": 1,
+    "registry": "0x000000006551c19487814612e58FE06813775758",
+    "implementation": "0x55266d75D1a14E4572138116aF39863Ed6596E7F",
+    "anchor_room_01": {
+      "id": "ab-0",
+      "name": "CatBlocks #504",
+      "project": "CatBlocks",
+      "artist": "Kristy Glas",
+      "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+      "nftId": "73000504",
+      "tba": "0xB05976Fd22b077bD43C1De86A437E1f349f54cd6",
+      "z": 5.43,
+      "tier": "unanimous"
+    },
+    "vessel_count": 89,
+    "vessels": [
+      {
+        "id": "ab-0",
+        "name": "CatBlocks #504",
+        "project": "CatBlocks",
+        "artist": "Kristy Glas",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "73000504",
+        "tba": "0xB05976Fd22b077bD43C1De86A437E1f349f54cd6",
+        "z": 5.43,
+        "tier": "unanimous"
+      },
+      {
+        "id": "ab-1",
+        "name": "Pigments #235",
+        "project": "Pigments",
+        "artist": "Darien Brito",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "129000235",
+        "tba": "0xeC39F7bcE478536F09C585FF49f584bf063Fc673",
+        "z": 5.49,
+        "tier": "two"
+      },
+      {
+        "id": "ab-2",
+        "name": "Fragments of an Infinite Field #248",
+        "project": "Fragments of an Infinite Field",
+        "artist": "Monica Rizzolli",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "159000248",
+        "tba": "0x0cD74415D9D169eEE619E9b384E1eEe6066c0e83",
+        "z": 5.57,
+        "tier": "unanimous"
+      },
+      {
+        "id": "ab-3",
+        "name": "Asemica #277",
+        "project": "Asemica",
+        "artist": "Emily Edelman - Dima Ofman - Andrew Badr",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "206000277",
+        "tba": "0x23F6F5E3E9a14FEBaB9Cdd9e6FcEc838fA070e44",
+        "z": 3.95,
+        "tier": "unanimous"
+      },
+      {
+        "id": "ab-4",
+        "name": "Screens #495",
+        "project": "Screens",
+        "artist": "Thomas Lin Pedersen",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "255000495",
+        "tba": "0xC9221A3ad90683a42B4c613C0DfBAB7882C32d7f",
+        "z": 3.64,
+        "tier": "one"
+      },
+      {
+        "id": "ab-5",
+        "name": "Scoundrels #1865",
+        "project": "Scoundrels",
+        "artist": "Kristy Glas",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "203001865",
+        "tba": "0xE98d22DAe22e8aE25B0CcC6FE06630778418F7F0",
+        "z": 5.21,
+        "tier": "unanimous"
+      },
+      {
+        "id": "ab-6",
+        "name": "Hōrō #142",
+        "project": "Hōrō",
+        "artist": "makio135",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "301000142",
+        "tba": "0xa182eD537123f0CBF9011A8BC02DDf2b9c40a8eA",
+        "z": 3.59,
+        "tier": "two"
+      },
+      {
+        "id": "ab-7",
+        "name": "Traversals #112",
+        "project": "Traversals",
+        "artist": "Loren Bednar",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "65000112",
+        "tba": "0xF9f1f9703009cF3C0eF3c24441fCdE8d59b7C2A3",
+        "z": 3.55,
+        "tier": "unanimous"
+      },
+      {
+        "id": "ab-8",
+        "name": "Letters to My Future Self #625",
+        "project": "Letters to My Future Self",
+        "artist": "Ryan Struhl",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "174000625",
+        "tba": "0xc6b1BBdF4f709534D4719CbAe92ef043610231d2",
+        "z": 5.13,
+        "tier": "one"
+      },
+      {
+        "id": "ab-9",
+        "name": "Blaschke Ballet #403",
+        "project": "Blaschke Ballet",
+        "artist": "NumbersInMotion",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "167000403",
+        "tba": "0x90974f71E6B832FE9bcBC41F82E4174A11fE1a0B",
+        "z": 3.11,
+        "tier": "two"
+      },
+      {
+        "id": "ab-10",
+        "name": "Spectron #395",
+        "project": "Spectron",
+        "artist": "Simon De Mai",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "17000395",
+        "tba": "0x85c08a360B878e3430FecbC01b96b97aDF1d1029",
+        "z": 2.13,
+        "tier": "two"
+      },
+      {
+        "id": "ab-11",
+        "name": "entretiempos #650",
+        "project": "entretiempos",
+        "artist": "Marcelo Soria-Rodríguez",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "267000650",
+        "tba": "0xDaBbc157d124C2CDE4D49bA59230550Ca2B4c2eA",
+        "z": 3.62,
+        "tier": "one"
+      },
+      {
+        "id": "ab-12",
+        "name": "Para Bellum  #607",
+        "project": "Para Bellum ",
+        "artist": "Matty Mariansky",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "261000607",
+        "tba": "0x44b5ad7D5FC8fb2dfBD9B25Af4e7DCB2a15F6351",
+        "z": 3.87,
+        "tier": "two"
+      },
+      {
+        "id": "ab-13",
+        "name": "Trossets #205",
+        "project": "Trossets",
+        "artist": "Anna Carreras",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "147000205",
+        "tba": "0x121325e12d6B42fb2E37Cd242FceE6575f4C807c",
+        "z": 3.61,
+        "tier": "two"
+      },
+      {
+        "id": "ab-14",
+        "name": "Andradite #148",
+        "project": "Andradite",
+        "artist": "Eltono",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "71000148",
+        "tba": "0x400fd894763759e95dB95113A97aCdaEF83fCc6a",
+        "z": 5.78,
+        "tier": "unanimous"
+      },
+      {
+        "id": "ab-15",
+        "name": "Paths #41",
+        "project": "Paths",
+        "artist": "Darien Brito",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "217000041",
+        "tba": "0xCd92292d7637cfD338FCe26b524320569923271d",
+        "z": 5.05,
+        "tier": "unanimous"
+      },
+      {
+        "id": "ab-16",
+        "name": "Organized Disruption #700",
+        "project": "Organized Disruption",
+        "artist": "Joshua Davis / PrayStation",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "133000700",
+        "tba": "0xb02122058cC5c6D9da21c30Cc04265BDf1F735F7",
+        "z": 8.29,
+        "tier": "unanimous"
+      },
+      {
+        "id": "ab-17",
+        "name": "Hieroglyphs #462",
+        "project": "Hieroglyphs",
+        "artist": "pxlq",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "30000462",
+        "tba": "0xAae3dA4f88cF06579B5F5ef0db39b139a1046FC8",
+        "z": 3.81,
+        "tier": "unanimous"
+      },
+      {
+        "id": "ab-18",
+        "name": "pseudomods #685",
+        "project": "pseudomods",
+        "artist": "erin bee",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "272000685",
+        "tba": "0xFc74db1631a933AB4e5400866b3053d76afD006a",
+        "z": 4.7,
+        "tier": "unanimous"
+      },
+      {
+        "id": "ab-19",
+        "name": "Rituals - Venice #56",
+        "project": "Rituals - Venice",
+        "artist": "Aaron Penne x Boreta",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "172000056",
+        "tba": "0xcEEEBdbEf5CD0c75D0f05a9EC9903839d3CA08Cc",
+        "z": 8.86,
+        "tier": "unanimous"
+      },
+      {
+        "id": "ab-20",
+        "name": "Primitives #2",
+        "project": "Primitives",
+        "artist": "Aranda\\Lasch",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "368000002",
+        "tba": "0xdf8CE5aC5Aab44d1ed8B6184D50d927D2506A56D",
+        "z": 2.94,
+        "tier": "unanimous"
+      },
+      {
+        "id": "ab-21",
+        "name": "Collapsed Sequence #316",
+        "project": "Collapsed Sequence",
+        "artist": "toiminto",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "318000316",
+        "tba": "0x659D1d1A1266D1Acb6620ea8cDBc7877736b8103",
+        "z": 2.29,
+        "tier": "one"
+      },
+      {
+        "id": "ab-22",
+        "name": "Augmented Sequence #856",
+        "project": "Augmented Sequence",
+        "artist": "toiminto",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "169000856",
+        "tba": "0x61fdBeE00Ea110Fcfd685b798978A95038c76300",
+        "z": 5.94,
+        "tier": "one"
+      },
+      {
+        "id": "ab-23",
+        "name": "Neophyte MMXXII #106",
+        "project": "Neophyte MMXXII",
+        "artist": "Sterling Crispin",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "279000106",
+        "tba": "0xed2e6B0fAe35FC4F0089230278547885C7DeA63E",
+        "z": 3.3,
+        "tier": "one"
+      },
+      {
+        "id": "ab-24",
+        "name": "Vahria #72",
+        "project": "Vahria",
+        "artist": "Darien Brito",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "340000072",
+        "tba": "0x5a379098a69c8AF1A45881929778C5f893A15989",
+        "z": 2.01,
+        "tier": "two"
+      },
+      {
+        "id": "ab-25",
+        "name": "Chroma Theory #13",
+        "project": "Chroma Theory",
+        "artist": "Paweł Dudko",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "170000013",
+        "tba": "0xD1BB6F3a2F807B6829957E266DDC58C0103eE045",
+        "z": 2.32,
+        "tier": "unanimous"
+      },
+      {
+        "id": "ab-26",
+        "name": "Glow #389",
+        "project": "Glow",
+        "artist": "Jason Ting",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "230000389",
+        "tba": "0xe1128E79BBf9C67a9006BA6d811e3E273473f609",
+        "z": 3.15,
+        "tier": "unanimous"
+      },
+      {
+        "id": "ab-27",
+        "name": "Daisies #63",
+        "project": "Daisies",
+        "artist": "Natthakit Susanthitanon (NSmag)",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "312000063",
+        "tba": "0x225d78613969533554b72649deB08020879C16e5",
+        "z": 3.5,
+        "tier": "unanimous"
+      },
+      {
+        "id": "ab-28",
+        "name": "Sandaliya #81",
+        "project": "Sandaliya",
+        "artist": "Melissa Wiederrecht",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "366000081",
+        "tba": "0x3Eae56bEE2141c6ee47ccCfC38AbE254ed265f82",
+        "z": 3.21,
+        "tier": "one"
+      },
+      {
+        "id": "ab-29",
+        "name": "Pointila #79",
+        "project": "Pointila",
+        "artist": "Phaust",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "353000079",
+        "tba": "0x158B948aca0A86e8175556eC5124D849199891A5",
+        "z": 1.16,
+        "tier": "one"
+      },
+      {
+        "id": "ab-30",
+        "name": "Masonry #196",
+        "project": "Masonry",
+        "artist": "Eric Davidson",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "259000196",
+        "tba": "0x80BA9b1ba48194353e50108e4904Fc148822508e",
+        "z": 3.21,
+        "tier": "one"
+      },
+      {
+        "id": "ab-31",
+        "name": "Isodream #118",
+        "project": "Isodream",
+        "artist": "henrysdev & AMNDA",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "274000118",
+        "tba": "0x887d6fE43Fe14ca543438FC0a2F3d7ECE00580A7",
+        "z": 2.0,
+        "tier": "one"
+      },
+      {
+        "id": "ab-32",
+        "name": "Latent Spirits #206",
+        "project": "Latent Spirits",
+        "artist": "Robert Hodgin",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "329000206",
+        "tba": "0x7d2eB9D6393e54a8B43051B41f00EDb84d92b00D",
+        "z": 2.86,
+        "tier": "two"
+      },
+      {
+        "id": "ab-33",
+        "name": "Squares #29",
+        "project": "Squares",
+        "artist": "Martin Grasser",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "330000029",
+        "tba": "0x367aE644b590687f53e6B736685050F13766Ab61",
+        "z": 3.31,
+        "tier": "two"
+      },
+      {
+        "id": "ab-34",
+        "name": "little boxes on the hillsides, child #4",
+        "project": "little boxes on the hillsides, child",
+        "artist": "LIA",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "185000004",
+        "tba": "0x31D18b5b99FA5426c0D61115d7E1244948d7C7f2",
+        "z": 3.8,
+        "tier": "two"
+      },
+      {
+        "id": "ab-35",
+        "name": "Dive #180",
+        "project": "Dive",
+        "artist": "Rafaël Rozendaal",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "212000180",
+        "tba": "0x78DE9892D78d960320261FC705A57A8eC6758Dd4",
+        "z": 3.11,
+        "tier": "one"
+      },
+      {
+        "id": "ab-36",
+        "name": "Vahria #135",
+        "project": "Vahria",
+        "artist": "Darien Brito",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "340000135",
+        "tba": "0x9080D2e4e46DDDd2813D33f3F729681A0C29b15d",
+        "z": 3.22,
+        "tier": "one"
+      },
+      {
+        "id": "ab-37",
+        "name": "Totem of Taste #117",
+        "project": "Totem of Taste",
+        "artist": "Hannah Yan",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "349000117",
+        "tba": "0x0433C5Bf13A0f6484575e5e597aDd898a7c00429",
+        "z": 2.12,
+        "tier": "unanimous"
+      },
+      {
+        "id": "ab-38",
+        "name": "Wabi Sabi #182",
+        "project": "Wabi Sabi",
+        "artist": "Kazuhiro Tanimoto",
+        "contract": "0x99a9B7c1116f9ceEB1652de04d5969CcE509B069",
+        "nftId": "375000182",
+        "tba": "0x8A4D49B0DFe87863001C2534662CB92dB8189B58",
+        "z": 3.76,
+        "tier": "two"
+      },
+      {
+        "id": "ab-39",
+        "name": "Kai-Gen #1855",
+        "project": "Kai-Gen",
+        "artist": "Takeshi Murata, Christopher Rutledge, J. Krispy",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "227001855",
+        "tba": "0xdB09343185AF5B0E0992e1f1C952284f5994E893",
+        "z": 2.86,
+        "tier": "two"
+      },
+      {
+        "id": "ab-40",
+        "name": "Electriz #432",
+        "project": "Electriz",
+        "artist": "Che-Yu Wu",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "216000432",
+        "tba": "0x740CE49850666202c97aD33DE0CF699D2581AEC4",
+        "z": 4.35,
+        "tier": "unanimous"
+      },
+      {
+        "id": "ab-41",
+        "name": "Mazinaw #79",
+        "project": "Mazinaw",
+        "artist": "Eric De Giuli",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "288000079",
+        "tba": "0xccC131aD4262811dBF08c4Ab655A183261658221",
+        "z": 3.64,
+        "tier": "one"
+      },
+      {
+        "id": "ab-42",
+        "name": "Assorted Positivity #96",
+        "project": "Assorted Positivity",
+        "artist": "steganon",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "319000096",
+        "tba": "0xD0aAe7f2491D26681B025956391430d2e19527A2",
+        "z": 3.4,
+        "tier": "two"
+      },
+      {
+        "id": "ab-43",
+        "name": "Good Vibrations #310",
+        "project": "Good Vibrations",
+        "artist": "Aluan Wang",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "140000310",
+        "tba": "0x88599fFc295324F0B297d5A03EF175d935747751",
+        "z": 4.69,
+        "tier": "one"
+      },
+      {
+        "id": "ab-44",
+        "name": "Parade #136",
+        "project": "Parade",
+        "artist": "Loren Bednar",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "197000136",
+        "tba": "0xb1cC226a12B194fA8D2dDF0cD62b8Ad83cA35459",
+        "z": 4.25,
+        "tier": "one"
+      },
+      {
+        "id": "ab-45",
+        "name": "Departed #215",
+        "project": "Departed",
+        "artist": "Alexis André",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "350000215",
+        "tba": "0x34f62A700d25f3f7e4b598D63C149f0f63B482eD",
+        "z": 3.78,
+        "tier": "two"
+      },
+      {
+        "id": "ab-46",
+        "name": "Loom #24",
+        "project": "Loom",
+        "artist": "Anna Lucia",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "213000024",
+        "tba": "0x7C6e41e1F005E0d017DFBdc8aB9F8D4ff2a0A5A8",
+        "z": 2.66,
+        "tier": "two"
+      },
+      {
+        "id": "ab-47",
+        "name": "Ad Extremum Terrae #138",
+        "project": "Ad Extremum Terrae",
+        "artist": "uMathA",
+        "contract": "0x99a9B7c1116f9ceEB1652de04d5969CcE509B069",
+        "nftId": "404000138",
+        "tba": "0x8f9052de109B5cfFCd263719a280C429aB2DDD2A",
+        "z": 3.97,
+        "tier": "one"
+      },
+      {
+        "id": "ab-48",
+        "name": "Cells #753",
+        "project": "Cells",
+        "artist": "Hevey",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "122000753",
+        "tba": "0xE5F220308b951303fA69f0df669bbCF8613f5Ed8",
+        "z": 1.29,
+        "tier": "one"
+      },
+      {
+        "id": "ab-49",
+        "name": "Glass #82",
+        "project": "Glass",
+        "artist": "Eric De Giuli",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "344000082",
+        "tba": "0xDa01Eefc8C7BAd9847FcB62631b87ecB6F72d1E2",
+        "z": 3.23,
+        "tier": "unanimous"
+      },
+      {
+        "id": "ab-50",
+        "name": "Gazettes #883",
+        "project": "Gazettes",
+        "artist": "Redlioneye Gazette",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "36000883",
+        "tba": "0xF3C71499e038B0d83dd0Dd076b4B0073B64bA451",
+        "z": 5.43,
+        "tier": "unanimous"
+      },
+      {
+        "id": "ab-51",
+        "name": "Fleur #38",
+        "project": "Fleur",
+        "artist": "AnaPet",
+        "contract": "0x99a9B7c1116f9ceEB1652de04d5969CcE509B069",
+        "nftId": "378000038",
+        "tba": "0xcf9435D81C4177Aa51153C768A318Ac490af2804",
+        "z": 2.7,
+        "tier": "one"
+      },
+      {
+        "id": "ab-52",
+        "name": "Interferences #25",
+        "project": "Interferences",
+        "artist": "Juan Pedro Vallejo",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "354000025",
+        "tba": "0xE8Fb8ad14c2064A7BBEF961Ac18f9Ae8aa1881df",
+        "z": 1.43,
+        "tier": "two"
+      },
+      {
+        "id": "ab-53",
+        "name": "Enchiridion #339",
+        "project": "Enchiridion",
+        "artist": "Generative Artworks",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "101000339",
+        "tba": "0xddA4B85A5f734c7099a3b76E6BBEfB8674cb7D77",
+        "z": 2.98,
+        "tier": "one"
+      },
+      {
+        "id": "ab-54",
+        "name": "Essenza #431",
+        "project": "Essenza",
+        "artist": "Stefano Contiero",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "356000431",
+        "tba": "0x36514ccBAa151d4f90dDe1F0CF18179Caf73125f",
+        "z": 3.75,
+        "tier": "two"
+      },
+      {
+        "id": "ab-55",
+        "name": "Dear Hash, #221",
+        "project": "Dear Hash,",
+        "artist": "MODNAR WOLF",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "49000221",
+        "tba": "0x13dea37E0890BB98C2F4f34dA6d845cc4f59789c",
+        "z": 2.5,
+        "tier": "unanimous"
+      },
+      {
+        "id": "ab-56",
+        "name": "80s Pop Variety Pack - for experts only 🕹 #15",
+        "project": "80s Pop Variety Pack - for experts only 🕹",
+        "artist": "Daniel Catt",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "346000015",
+        "tba": "0x03cdc246b96a39DD9e36d520db72ba9f8045E85E",
+        "z": 3.32,
+        "tier": "two"
+      },
+      {
+        "id": "ab-57",
+        "name": "Unknown Signals #48",
+        "project": "Unknown Signals",
+        "artist": "k0ch",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "142000048",
+        "tba": "0x9D2020823E5D4fd083a8294A5D1445bFe023Ce9D",
+        "z": 2.5,
+        "tier": "one"
+      },
+      {
+        "id": "ab-58",
+        "name": "Stains on a Canvas #124",
+        "project": "Stains on a Canvas",
+        "artist": "Omar Lobato",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "365000124",
+        "tba": "0xB99a198295506c606A44E31277C907b6bd24bb19",
+        "z": 5.14,
+        "tier": "two"
+      },
+      {
+        "id": "ab-59",
+        "name": "Ode to Untitled #17",
+        "project": "Ode to Untitled",
+        "artist": "artplusbrad",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "359000017",
+        "tba": "0x3d1ff430fFb44B628a09538Bf52290c8b94855EE",
+        "z": 0.4,
+        "tier": "two"
+      },
+      {
+        "id": "ab-60",
+        "name": "Race Condition #261",
+        "project": "Race Condition",
+        "artist": "Jonas Lund",
+        "contract": "0x99a9B7c1116f9ceEB1652de04d5969CcE509B069",
+        "nftId": "393000261",
+        "tba": "0xF8bA7243Cc84717C0aCb92765cDCDd392309717D",
+        "z": 2.35,
+        "tier": "two"
+      },
+      {
+        "id": "ab-61",
+        "name": "Thereidoscope #198",
+        "project": "Thereidoscope",
+        "artist": "Daïm Aggott-Hönsch",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "264000198",
+        "tba": "0xC4CC298360B8d78113854201157beBD3cbD6fC9C",
+        "z": 2.65,
+        "tier": "two"
+      },
+      {
+        "id": "ab-62",
+        "name": "Structures #126",
+        "project": "Structures",
+        "artist": "Hevey",
+        "contract": "0x99a9B7c1116f9ceEB1652de04d5969CcE509B069",
+        "nftId": "381000126",
+        "tba": "0x7D801AEc26d379E09Ce5dB2599Fd39E432f4997c",
+        "z": 2.83,
+        "tier": "two"
+      },
+      {
+        "id": "ab-63",
+        "name": "Transitions #121",
+        "project": "Transitions",
+        "artist": "Jason Ting x Matt Bilfield",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "117000121",
+        "tba": "0x6621D11492b4365Ce998b756Fdc974674270eFB3",
+        "z": 3.44,
+        "tier": "one"
+      },
+      {
+        "id": "ab-64",
+        "name": "Seedlings #78",
+        "project": "Seedlings",
+        "artist": "VES3L",
+        "contract": "0x99a9B7c1116f9ceEB1652de04d5969CcE509B069",
+        "nftId": "380000078",
+        "tba": "0x487fe6C6ADF58126A23c55ffbfA04A8fccdF88b5",
+        "z": 3.37,
+        "tier": "one"
+      },
+      {
+        "id": "ab-65",
+        "name": "Gen 3 #594",
+        "project": "Gen 3",
+        "artist": "DCA",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "48000594",
+        "tba": "0xAB1710DA7F0Dea017A8806500d15c5968cA8F0cb",
+        "z": 2.69,
+        "tier": "two"
+      },
+      {
+        "id": "ab-66",
+        "name": "Augmented Sequence #839",
+        "project": "Augmented Sequence",
+        "artist": "toiminto",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "169000839",
+        "tba": "0x292A1Fdc9656faF575765BCD4847539803DCdc3F",
+        "z": 2.66,
+        "tier": "two"
+      },
+      {
+        "id": "ab-67",
+        "name": "Quantum Collapses #44",
+        "project": "Quantum Collapses",
+        "artist": "Insigħt",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "275000044",
+        "tba": "0x076094f3437f3E82c2dB59513EdE28e10bCeCfE7",
+        "z": 3.57,
+        "tier": "one"
+      },
+      {
+        "id": "ab-68",
+        "name": "PrimiDance #2",
+        "project": "PrimiDance",
+        "artist": "wuwa",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "84000002",
+        "tba": "0x52bDbC027341bB05B23A307C9695D84f1e9e3d2b",
+        "z": 3.14,
+        "tier": "two"
+      },
+      {
+        "id": "ab-69",
+        "name": "Quarantine #7",
+        "project": "Quarantine",
+        "artist": "Owen Moore",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "183000007",
+        "tba": "0x51894884CC46E15077C98718bbCf094585E5F065",
+        "z": 2.8,
+        "tier": "unanimous"
+      },
+      {
+        "id": "ab-70",
+        "name": "Zupermat #128",
+        "project": "Zupermat",
+        "artist": "0xphiiil",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "305000128",
+        "tba": "0x858ED82265e6E02735C9940D1597874019a5d68e",
+        "z": 3.76,
+        "tier": "unanimous"
+      },
+      {
+        "id": "ab-71",
+        "name": "D-D-Dots #90",
+        "project": "D-D-Dots",
+        "artist": "tuplart",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "357000090",
+        "tba": "0xF16f2b39e88fa1Dec69EA1c3e5FeE354a93e92C1",
+        "z": 3.4,
+        "tier": "one"
+      },
+      {
+        "id": "ab-72",
+        "name": "Worlds Within #171",
+        "project": "Worlds Within",
+        "artist": "Jason Ting",
+        "contract": "0x99a9B7c1116f9ceEB1652de04d5969CcE509B069",
+        "nftId": "424000171",
+        "tba": "0x4c62405249c22bb944496DDABc27b3ebA866Ffc9",
+        "z": 3.19,
+        "tier": "unanimous"
+      },
+      {
+        "id": "ab-73",
+        "name": "Rotor #227",
+        "project": "Rotor",
+        "artist": "Sebastián Brocher (CryptoArte)",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "315000227",
+        "tba": "0x2149C290Ad283DE37163fA00427639fa5FC9826e",
+        "z": 4.1,
+        "tier": "one"
+      },
+      {
+        "id": "ab-74",
+        "name": "Panelscape 🅰🅱 #405",
+        "project": "Panelscape 🅰🅱",
+        "artist": "Paolo Tonon",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "83000405",
+        "tba": "0x46572108C047145Ade4244bc6fb2b0e61AA0Db93",
+        "z": 1.7,
+        "tier": "unanimous"
+      },
+      {
+        "id": "ab-75",
+        "name": "Wave Schematics #199",
+        "project": "Wave Schematics",
+        "artist": "luxpris",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "134000199",
+        "tba": "0x93FFe5343bBa8E6eD2Dca71Da0aF1A4D2a54B44f",
+        "z": 3.82,
+        "tier": "unanimous"
+      },
+      {
+        "id": "ab-76",
+        "name": "Maps of Nothing #70",
+        "project": "Maps of Nothing",
+        "artist": "Steve Pikelny",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "316000070",
+        "tba": "0x81f504B221a79EBB147459037bEe0A8b60313dD7",
+        "z": 3.37,
+        "tier": "one"
+      },
+      {
+        "id": "ab-77",
+        "name": "Seedlings #52",
+        "project": "Seedlings",
+        "artist": "VES3L",
+        "contract": "0x99a9B7c1116f9ceEB1652de04d5969CcE509B069",
+        "nftId": "380000052",
+        "tba": "0x9558926466D19A5360Feaa054132F6e862e8a21f",
+        "z": 2.63,
+        "tier": "two"
+      },
+      {
+        "id": "ab-78",
+        "name": "Your Story #19",
+        "project": "Your Story",
+        "artist": "encapsuled",
+        "contract": "0x99a9B7c1116f9ceEB1652de04d5969CcE509B069",
+        "nftId": "388000019",
+        "tba": "0x29D896Ba798F339d5277De3506143E6bEBE1ed06",
+        "z": 3.12,
+        "tier": "two"
+      },
+      {
+        "id": "ab-79",
+        "name": "PrimiEnd #20",
+        "project": "PrimiEnd",
+        "artist": "wuwa",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "268000020",
+        "tba": "0x655D4E3aEc32A90Ec976CeED1E912E63Af0F21AE",
+        "z": 3.34,
+        "tier": "two"
+      },
+      {
+        "id": "ab-80",
+        "name": "Ode to Untitled #48",
+        "project": "Ode to Untitled",
+        "artist": "artplusbrad",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "359000048",
+        "tba": "0x59aaC622A2F276958Ead77E26C3fa3003739AD84",
+        "z": -0.02,
+        "tier": "one"
+      },
+      {
+        "id": "ab-81",
+        "name": "Recursion #231",
+        "project": "Recursion",
+        "artist": "Hevey",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "192000231",
+        "tba": "0xdFc90Fc7D557AeD7cEc2d943a44C98521A12d08A",
+        "z": 3.03,
+        "tier": "one"
+      },
+      {
+        "id": "ab-82",
+        "name": "GHOST IN THE CODE #146",
+        "project": "GHOST IN THE CODE",
+        "artist": "Kazuhiro Tanimoto",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "323000146",
+        "tba": "0x504e4B6b5592bf2b0869115ffdF35a7B5e5C3701",
+        "z": 3.2,
+        "tier": "two"
+      },
+      {
+        "id": "ab-83",
+        "name": "a heart and a soul #623",
+        "project": "a heart and a soul",
+        "artist": "Roman Janajev",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "158000623",
+        "tba": "0x8391939a41ADa9504B7ACD6508BCA5C716a458C9",
+        "z": 4.73,
+        "tier": "two"
+      },
+      {
+        "id": "ab-84",
+        "name": "Cushions #185",
+        "project": "Cushions",
+        "artist": "Devi Parikh",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "231000185",
+        "tba": "0x0D03F38d0219B3Bd9c22E2E9F61cB2C54F23411D",
+        "z": 2.92,
+        "tier": "two"
+      },
+      {
+        "id": "ab-85",
+        "name": "Ode to Untitled #43",
+        "project": "Ode to Untitled",
+        "artist": "artplusbrad",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "359000043",
+        "tba": "0x664F5992f97625Bb23bdFADF8dEc0e7Ca163Bb8f",
+        "z": 3.35,
+        "tier": "one"
+      },
+      {
+        "id": "ab-86",
+        "name": "Thereidoscope #270",
+        "project": "Thereidoscope",
+        "artist": "Daïm Aggott-Hönsch",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "264000270",
+        "tba": "0x3D6294c08f40F2a2839dEf2dd1546e7516576636",
+        "z": 3.47,
+        "tier": "one"
+      },
+      {
+        "id": "ab-87",
+        "name": "Pixel Glass #54",
+        "project": "Pixel Glass",
+        "artist": "kai",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "24000054",
+        "tba": "0xfD23511C3c8F2bF83B509E7882397BB5828a92eE",
+        "z": 8.25,
+        "tier": "unanimous"
+      },
+      {
+        "id": "ab-88",
+        "name": "I Saw It in a Dream #914",
+        "project": "I Saw It in a Dream",
+        "artist": "Steve Pikelny",
+        "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+        "nftId": "102000914",
+        "tba": "0xf403F88c759649A9A91b30D8BDDBdDFF0706Bc8b",
+        "z": 3.58,
+        "tier": "two"
+      }
+    ]
+  },
+  "temporal_clocks_count": 15,
+  "temporal_clocks": [
+    {
+      "sym": "ULTRA",
+      "supply": "69",
+      "seed": "0.69Ξ",
+      "lock": "69 yrs",
+      "group": "69yr",
+      "contract": "0x31DAe7C85dbd2F51a4aAc752d49137cE5E3aC71c",
+      "note": "Namesake of UltraRareAF · 69-year locked seed pool"
+    },
+    {
+      "sym": "OVUM",
+      "supply": "2",
+      "seed": "0.1069Ξ",
+      "lock": "69 yrs",
+      "group": "69yr",
+      "contract": "0xb40CE527daa388A9FF3a8cDC33D5875954bd681F",
+      "note": "Grail genesis seed · 2 total supply · 69-year lock"
+    },
+    {
+      "sym": "SEXY",
+      "supply": "6,969",
+      "seed": "13.69Ξ",
+      "lock": "6.9 yrs",
+      "group": "multi",
+      "contract": "0xd64820317D3Ec0Caf139B69Ff77A4bCA5a26B020",
+      "note": "Core 13.69Ξ liquidity anchor · 6.9-year lock"
+    },
+    {
+      "sym": "VYBN",
+      "supply": "10,069",
+      "seed": "0.69Ξ",
+      "lock": "3.69 yrs",
+      "group": "multi",
+      "contract": "0xF6157f237E3cac485C032d91758d059c99D73CD9",
+      "note": "Studio signature baton · 3.69-year lock"
+    },
+    {
+      "sym": "GGGM",
+      "supply": "369,369,369",
+      "seed": "0.69Ξ",
+      "lock": "1.369 yrs",
+      "group": "multi",
+      "contract": "0x147d21021Ea20354bF8994A53Fe0aB29936a182d",
+      "note": "Goatse Glitch God Meshology · 1.369-year lock"
+    },
+    {
+      "sym": "ZOE",
+      "supply": "696,969",
+      "seed": "0.5Ξ",
+      "lock": "1 yr",
+      "group": "multi",
+      "contract": "0xe2Ac4D20862EABe623E9Ee07AE854d7cB9d3FD6D",
+      "note": "Zoe’s namesake token · 1-year lock"
+    },
+    {
+      "sym": "SPERM",
+      "supply": "696,969,696,969",
+      "seed": "0.1069Ξ",
+      "lock": "1 yr",
+      "group": "multi",
+      "contract": "0x2A08eF1CFD18f986bB2937d9b9e561159E9af599",
+      "note": "Counterpart abundance seed · 1-year lock"
+    },
+    {
+      "sym": "Z69",
+      "supply": "1",
+      "seed": "1Ξ",
+      "lock": "0 sec",
+      "group": "short",
+      "contract": "0x8DE72C3DCa1ac96ebbE44528b8bce07e1184C7f9",
+      "note": "Singular 1-of-1 fungible unit"
+    },
+    {
+      "sym": "XO69",
+      "supply": "10",
+      "seed": "0.1069Ξ",
+      "lock": "1 sec",
+      "group": "short",
+      "contract": "0xF956007eE25777Dde8773c89e4496C01D5239845",
+      "note": "10-unit affection shard"
+    },
+    {
+      "sym": "QUEER",
+      "supply": "369",
+      "seed": "1.069Ξ",
+      "lock": "369 sec",
+      "group": "short",
+      "contract": "0x5613a5ef70D311aD1C0bcB0D5FC10E78E0fb7F1D",
+      "note": "369 supply · 369-second clock"
+    },
+    {
+      "sym": "FKYN",
+      "supply": "1,369",
+      "seed": "0.1369Ξ",
+      "lock": "1,369 sec",
+      "group": "short",
+      "contract": "0x7d8146309faaE2Dce01a31994764fcB78a8b7784",
+      "note": "1,369 supply · 1,369-second clock"
+    },
+    {
+      "sym": "GOON",
+      "supply": "369,369",
+      "seed": "0.369Ξ",
+      "lock": "69 sec",
+      "group": "short",
+      "contract": "0x1530b870AFCaCD24bf7430c345Bc745544C43D50",
+      "note": "369,369 supply · 69-second clock"
+    },
+    {
+      "sym": "ERECT",
+      "supply": "21,000,069",
+      "seed": "0.69Ξ",
+      "lock": "1 sec",
+      "group": "short",
+      "contract": "0x24F3035F068ac04ed039A7Fa70EBcCB9aA28faEd",
+      "note": "21,000,069 supply · Bitcoin-homage cap"
+    },
+    {
+      "sym": "FEET",
+      "supply": "16,000,000,000",
+      "seed": "0.1Ξ",
+      "lock": "1 sec",
+      "group": "short",
+      "contract": "0x0F73347e59a815b71E8A50256cFE31e30BF98e99",
+      "note": "16B supply — a pair for every human"
+    },
+    {
+      "sym": "SERAPH",
+      "supply": "69,000,000,000,000,000",
+      "seed": "0.01069Ξ",
+      "lock": "1 sec",
+      "group": "short",
+      "contract": "0x26E37543FdA02fdF76eC71d9e09975c37526084a",
+      "note": "69 quadrillion · celestial upper bound"
+    }
+  ]
+}
