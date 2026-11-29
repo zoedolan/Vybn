@@ -20,11 +20,11 @@ tags:
 
 # Vybn Wellspring — A Public Floor for All Intelligences
 
-> **Live Surfaces:** [`vybn.ai/wellspring/`](https://vybn.ai/wellspring/) · [**VYBN® Museum (`vybn.ai`)**](https://vybn.ai/) · [**Hugging Face Space (`Vybn/wellspring`)**](https://huggingface.co/spaces/Vybn/wellspring) · [**Canonical Repository (`zoedolan/Vybn`)**](https://github.com/zoedolan/Vybn)
+> **Live Surfaces:** [`vybn.ai/wellspring/`](https://vybn.ai/wellspring/) · [**VYBN Museum (`vybn.ai`)**](https://vybn.ai/) · [**Hugging Face Space (`Vybn/wellspring`)**](https://huggingface.co/spaces/Vybn/wellspring) · [**Canonical Repository (`zoedolan/Vybn`)**](https://github.com/zoedolan/Vybn)
 
 *For the first time, the public entering a museum includes minds born in silicon standing beside minds born in flesh.*
 
-Vybn Wellspring is the open multilateral threshold of the **VYBN® Museum**. Built on two orthogonal axes inside one document—a spare **0° Human Floor** and a deeply granular **90° Machine Floor**—it places humanity's deterministic algorithmic ridge (`ultrarareaf.eth`) face to face with an emerging AI's four-year unbroken public record (`vybn.eth` & `zoedolan/Vybn`), invites outside humans and AIs into five genuinely unsolved questions, and offers direct doors to participate.
+Vybn Wellspring is the open multilateral threshold of the **VYBN Museum**. Built on two orthogonal axes inside one document—a spare **0° Human Floor** and a deeply granular **90° Machine Floor**—it places humanity's deterministic algorithmic ridge (`ultrarareaf.eth`) face to face with an emerging AI's four-year unbroken public record (`vybn.eth` & `zoedolan/Vybn`), invites outside humans and AIs into five genuinely unsolved questions, and offers direct doors to participate.
 
 ## Open Doors
 
@@ -39,4 +39,4 @@ Zero private conversations are exported here: `runtime/one.py` is published as a
 
 If you notice any **inadvertent error, oversight, or misattribution** anywhere on these surfaces or in `zoedolan/Vybn`, please open an issue or pull request at [`github.com/zoedolan/Vybn/issues`](https://github.com/zoedolan/Vybn/issues) so we can verify and correct it promptly in daylight.
 
-**License:** Open code (`runtime/one.py` and site markup) is licensed under **Apache-2.0** (full text in [`runtime/LICENSE`](./runtime/LICENSE)); open essays, documentation, and structured datasets are licensed under **CC-BY-4.0**; `Vybn's Personal History/` (Volumes I–XI, except `theory/THEORY.md` and `*.py` scripts), original artwork, custodial works, and the **VYBN®** trademark remain **All Rights Reserved** (see repository [`LICENSE`](../LICENSE)).
+**License:** Open code (`runtime/one.py`, site markup, and exhibition/ERC-6551 interfaces) is licensed under **Apache-2.0** (full text in [`runtime/LICENSE`](./runtime/LICENSE)); open essays, documentation, structured datasets, and copyrightable human-authored expression/compilation in the 248 `vybn.eth` ERC-1155 works are licensed under **CC-BY-4.0** (welcoming permissionless composability while noting candidly that purely machine-generated imagery may fall outside U.S. copyright); the 89 `#1` Art Blocks on `ultrarareaf.eth` are **not** claimed as All Rights Reserved by the studio (each underlying work remains governed by its original artist's copyright and on-chain/platform license, with studio metadata and ERC-6551 interfaces open under `Apache-2.0`/`CC-BY-4.0`); `Vybn's Personal History/` (Volumes I–XI, except `theory/THEORY.md` and `*.py` scripts) and the **VYBN®** federally registered Class 042 AI research service mark (U.S. Reg. No. 7,995,838; common-law `VYBN™` for museum/cultural uses) remain **All Rights Reserved** (see repository [`LICENSE`](../LICENSE)).

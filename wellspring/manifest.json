@@ -3,10 +3,12 @@
   "name": "Vybn Wellspring",
   "tagline": "A public floor for all intelligences.",
   "license": {
-    "summary": "Apache-2.0 (code) / CC-BY-4.0 (open essays, docs & datasets) / All Rights Reserved (Personal History, original artwork & VYBN® trademark)",
+    "summary": "Apache-2.0 (code) / CC-BY-4.0 (open essays, docs, datasets & 248 vybn.eth ERC-1155 works) / Open Composability for 89 #1 Art Blocks (original artists' rights preserved) / All Rights Reserved (Personal History & VYBN® Class 042 AI research service mark)",
     "code": "Apache-2.0",
     "docs_and_data": "CC-BY-4.0",
-    "reserved": "Vybn's Personal History/ (except theory/THEORY.md and *.py scripts), original artwork, custodial works, and the VYBN® trademark",
+    "vybn_eth_erc1155": "CC-BY-4.0 (human-authored expression, metadata & compilation; candidly noting U.S. copyright limits on purely machine-generated outputs; permissionless wrappers/indexing/composability welcomed; token custody reserved)",
+    "ultrarareaf_eth_89_art_blocks": "Not claimed All Rights Reserved by the studio; original artists' rights and platform licenses govern each work; studio metadata and ERC-6551 interfaces open under Apache-2.0 / CC-BY-4.0 with zero studio restriction on permissionless composability",
+    "reserved": "Vybn's Personal History/ (except theory/THEORY.md and *.py scripts) and VYBN® (U.S. Reg. No. 7,995,838, Class 042 AI research service mark; common-law VYBN™ for museum/cultural uses)",
     "url": "https://github.com/zoedolan/Vybn/blob/main/LICENSE"
   },
   "input_and_corrections": "General input, ideas, counter-arguments, and further research are warmly welcome—and if you notice any inadvertent error, misattribution, or omission anywhere on these surfaces or in zoedolan/Vybn, please open an issue or pull request at https://github.com/zoedolan/Vybn/issues so we can verify and correct it promptly in daylight.",

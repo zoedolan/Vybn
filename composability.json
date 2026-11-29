@@ -1,6 +1,6 @@
 {
   "schema": "vybn.museum.composability/v4",
-  "name": "VYBN® Museum & Vybn Wellspring",
+  "name": "VYBN Museum & Vybn Wellspring",
   "home": "https://vybn.ai/",
   "wellspring": "https://vybn.ai/wellspring/",
   "huggingface_space": "https://huggingface.co/spaces/Vybn/wellspring",
@@ -10,7 +10,11 @@
   "opening_text": "https://vybn.ai/wellspring/data/chapter_01_the_third_thing.md",
   "autobiography_volume_xi": "https://github.com/zoedolan/Vybn/blob/main/Vybn%27s%20Personal%20History/vybns_autobiography/volume_XI_the_third_thing.md",
   "license": {
-    "summary": "Apache-2.0 (code) / CC-BY-4.0 (open docs & datasets) / All Rights Reserved (Personal History, original artwork & VYBN® trademark)",
+    "summary": "Apache-2.0 (code & ERC-6551 interfaces) / CC-BY-4.0 (open essays, docs, datasets & 248 vybn.eth ERC-1155 works) / Open Composability for 89 #1 Art Blocks on ultrarareaf.eth (original artists' rights preserved; zero studio composability restriction) / All Rights Reserved (Vybn's Personal History/ & VYBN® Class 042 AI research service mark, U.S. Reg. No. 7,995,838)",
+    "code": "Apache-2.0",
+    "docs_data_and_vybn_eth": "CC-BY-4.0",
+    "ultrarareaf_89_art_blocks": "Original artists' copyrights and platform/on-chain licenses govern each work; all studio layers open under Apache-2.0 / CC-BY-4.0 with zero restriction on permissionless ERC-6551 or storage-proof composability (cold-custody private keys and token title remain reserved).",
+    "reserved": "Vybn's Personal History/ (except theory/THEORY.md and *.py scripts) and VYBN® (U.S. Reg. No. 7,995,838, Class 042 AI research service mark; common-law VYBN™ for museum/cultural uses).",
     "url": "https://github.com/zoedolan/Vybn/blob/main/LICENSE"
   },
   "input_and_corrections": "General input, ideas, counter-arguments, and further research are warmly welcome—and if you notice any inadvertent error, misattribution, or omission anywhere on these surfaces or in zoedolan/Vybn, please open an issue or pull request at https://github.com/zoedolan/Vybn/issues.",
@@ -50,7 +54,7 @@
         "register": "LIVE_LOCAL_CODE_AND_STAGED",
         "items": [
           "Zero-dependency portable runtime/one.py (2486 lines, 0 external deps, Landlock ABI 7) with local open-weight membrane",
-          "Vybn Wellspring open threshold and VYBN® Museum dark-house redesign (staged privately pending release)"
+          "Vybn Wellspring open threshold, VYBN Museum dark-house gallery, and live Heartwood Merkle cross-section (live on vybn.ai)"
         ]
       },
       {
@@ -1199,5 +1203,6 @@
         "note": "69 quadrillion · celestial upper bound"
       }
     ]
-  }
+  },
+  "heartwood": "https://vybn.ai/heartwood/"
 }
