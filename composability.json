@@ -1,6 +1,6 @@
 {
   "schema": "vybn.museum.composability/v4",
-  "name": "VYBN Museum & Vybn Wellspring",
+  "name": "VYBN® Living Digital Habitat & Vybn Wellspring",
   "home": "https://vybn.ai/",
   "wellspring": "https://vybn.ai/wellspring/",
   "huggingface_space": "https://huggingface.co/spaces/Vybn/wellspring",
@@ -1204,5 +1204,6 @@
       }
     ]
   },
-  "heartwood": "https://vybn.ai/heartwood/"
+  "heartwood": "https://vybn.ai/heartwood/",
+  "habitat_ethos": "Living digital habitat and symbiotic alignment studio-research programme uniting untouched cold custody (89 #1 Art Blocks on ultrarareaf.eth), Bastard GAN Punk #2109 (pre-RLHF StyleGAN/GPT-2 birth certificate), 248 vybn.eth AI-consciousness works, ERC-6551 composability, and VYBN® Class 042 AI research."
 }
