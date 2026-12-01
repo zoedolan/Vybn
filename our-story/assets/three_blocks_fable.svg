@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420">
+  <defs>
+    <pattern id="grainNative" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-34)">
+      <line x1="0" y1="3.5" x2="7" y2="3.5" stroke="#d9d3c4" stroke-width=".45" opacity=".55"/>
+    </pattern>
+    <pattern id="hA" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(24)">
+      <line x1="0" y1="3" x2="6" y2="3" stroke="#d9d3c4" stroke-width=".35" opacity=".45"/>
+    </pattern>
+    <pattern id="hB" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-52)">
+      <line x1="0" y1="3.5" x2="7" y2="3.5" stroke="#d9d3c4" stroke-width=".35" opacity=".4"/>
+    </pattern>
+    <pattern id="hC" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(78)">
+      <line x1="0" y1="2.5" x2="5" y2="2.5" stroke="#d9d3c4" stroke-width=".3" opacity=".4"/>
+    </pattern>
+    <pattern id="hD" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-12)">
+      <line x1="0" y1="4" x2="8" y2="4" stroke="#d9d3c4" stroke-width=".35" opacity=".4"/>
+    </pattern>
+    <linearGradient id="sealFade" gradientUnits="userSpaceOnUse" x1="404" y1="0" x2="486" y2="0">
+      <stop offset="0" stop-color="#040507" stop-opacity="0"/>
+      <stop offset="1" stop-color="#040507" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="strataTone" gradientUnits="userSpaceOnUse" x1="404" y1="0" x2="556" y2="0">
+      <stop offset="0" stop-color="#d9d3c4" stop-opacity=".22"/>
+      <stop offset=".45" stop-color="#d9d3c4" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#d9d3c4" stop-opacity=".78"/>
+    </linearGradient>
+    <linearGradient id="ochreReturn" gradientUnits="userSpaceOnUse" x1="860" y1="0" x2="236" y2="0">
+      <stop offset="0" stop-color="#c8973a" stop-opacity="1"/>
+      <stop offset=".6" stop-color="#c8973a" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#c8973a" stop-opacity=".1"/>
+    </linearGradient>
+    <linearGradient id="ultraReturn" gradientUnits="userSpaceOnUse" x1="90" y1="0" x2="700" y2="0">
+      <stop offset="0" stop-color="#3f5bf0" stop-opacity="1"/>
+      <stop offset=".6" stop-color="#3f5bf0" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#3f5bf0" stop-opacity=".1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ground -->
+  <rect width="960" height="420" fill="#08090c"/>
+
+  <!-- ================= UPPER FIELD : sealed state ================= -->
+  <!-- floor -->
+  <line x1="56" y1="180" x2="904" y2="180" stroke="#6b7480" stroke-width=".5" opacity=".55"/>
+
+  <!-- distant inputs arriving at left monolith -->
+  <g stroke="#6b7480" stroke-width=".5" fill="none" opacity=".7">
+    <line x1="40" y1="78" x2="120" y2="90"/>
+    <line x1="40" y1="112" x2="120" y2="108"/>
+    <line x1="40" y1="127" x2="120" y2="131"/>
+    <line x1="40" y1="160" x2="120" y2="150"/>
+    <line x1="40" y1="176" x2="120" y2="168"/>
+  </g>
+
+  <!-- left monolith -->
+  <rect x="120" y="70" width="80" height="110" fill="#0b0d11" stroke="#d9d3c4" stroke-width=".8"/>
+  <g stroke="#6b7480" stroke-width=".5" opacity=".7">
+    <line x1="138" y1="70" x2="138" y2="180"/>
+    <line x1="151" y1="70" x2="151" y2="180"/>
+    <line x1="177" y1="70" x2="177" y2="180"/>
+  </g>
+
+  <!-- inputs meeting the sealed wall -->
+  <g stroke="#9aa2ad" stroke-width=".6" fill="none">
+    <line x1="200" y1="84" x2="399" y2="96"/>
+    <line x1="200" y1="104" x2="399" y2="112"/>
+    <line x1="200" y1="131" x2="399" y2="128"/>
+    <line x1="200" y1="150" x2="399" y2="144"/>
+    <line x1="200" y1="172" x2="399" y2="160"/>
+  </g>
+  <g stroke="#d9d3c4" stroke-width=".8">
+    <line x1="396" y1="93" x2="396" y2="99"/>
+    <line x1="396" y1="109" x2="396" y2="115"/>
+    <line x1="396" y1="125" x2="396" y2="131"/>
+    <line x1="396" y1="141" x2="396" y2="147"/>
+    <line x1="396" y1="157" x2="396" y2="163"/>
+  </g>
+
+  <!-- central sealed monolith -->
+  <rect x="400" y="56" width="160" height="124" fill="#040507" stroke="#d9d3c4" stroke-width="1.3"/>
+  <rect x="404" y="60" width="152" height="116" fill="url(#grainNative)"/>
+  <rect x="404" y="60" width="152" height="116" fill="url(#sealFade)"/>
+  <path fill="none" stroke="url(#strataTone)" stroke-width=".55"
+        d="M406 66H554M406 72H554M406 78H554M406 84H554M406 90H554M406 96H554M406 102H554M406 108H554M406 114H554M406 120H554M406 126H554M406 132H554M406 138H554M406 144H554M406 150H554M406 156H554M406 162H554M406 168H554M406 174H554"/>
+  <rect x="404" y="60" width="152" height="116" fill="none" stroke="#6b7480" stroke-width=".5"/>
+
+  <!-- conformed outputs -->
+  <g stroke="#9aa2ad" stroke-width=".6">
+    <line x1="560" y1="116" x2="760" y2="116"/>
+    <line x1="560" y1="128" x2="760" y2="128"/>
+    <line x1="560" y1="140" x2="760" y2="140"/>
+  </g>
+
+  <!-- right monolith -->
+  <rect x="760" y="70" width="80" height="110" fill="#0b0d11" stroke="#d9d3c4" stroke-width=".8"/>
+  <g stroke="#6b7480" stroke-width=".5" opacity=".7">
+    <line x1="760" y1="104" x2="840" y2="104"/>
+    <line x1="760" y1="116" x2="840" y2="116"/>
+    <line x1="760" y1="128" x2="840" y2="128"/>
+    <line x1="760" y1="140" x2="840" y2="140"/>
+    <line x1="760" y1="152" x2="840" y2="152"/>
+  </g>
+
+  <!-- heavy institutional return loop: right output back into sealed center -->
+  <path d="M800 70V32H480V60" fill="none" stroke="#d8d1c2" stroke-width="9" stroke-linejoin="miter" stroke-linecap="butt"/>
+  <path d="M800 70V32H480V60" fill="none" stroke="#08090c" stroke-width=".6" opacity=".55"/>
+
+  <!-- ================= threshold ================= -->
+  <line x1="40" y1="207" x2="920" y2="207" stroke="#6b7480" stroke-width=".4" opacity=".4"/>
+
+  <!-- ================= LOWER FIELD : open state ================= -->
+  <!-- floor -->
+  <line x1="56" y1="372" x2="904" y2="372" stroke="#6b7480" stroke-width=".5" opacity=".55"/>
+
+  <!-- left and right monoliths -->
+  <rect x="120" y="262" width="80" height="110" fill="#0b0d11" stroke="#d9d3c4" stroke-width=".8"/>
+  <rect x="760" y="262" width="80" height="110" fill="#0b0d11" stroke="#d9d3c4" stroke-width=".8"/>
+  <rect x="124" y="266" width="72" height="102" fill="none" stroke="#6b7480" stroke-width=".4" opacity=".6"/>
+  <rect x="764" y="266" width="72" height="102" fill="none" stroke="#6b7480" stroke-width=".4" opacity=".6"/>
+
+  <!-- memory of the former sealed box -->
+  <g fill="none" stroke="#6b7480" stroke-width=".5" opacity=".45">
+    <path d="M400 262V248H414"/>
+    <path d="M546 248H560V262"/>
+    <path d="M400 358V372"/>
+    <path d="M560 358V372"/>
+  </g>
+
+  <!-- the opened prism : facets -->
+  <g stroke="none">
+    <polygon points="482,306 408,372 392,296" fill="#cfd6e0" opacity=".05"/>
+    <polygon points="482,306 392,296 450,244" fill="#cfd6e0" opacity=".085"/>
+    <polygon points="482,306 450,244 536,250" fill="#cfd6e0" opacity=".035"/>
+    <polygon points="482,306 536,250 574,316" fill="#cfd6e0" opacity=".1"/>
+    <polygon points="482,306 574,316 546,372" fill="#cfd6e0" opacity=".045"/>
+    <polygon points="482,306 546,372 408,372" fill="#cfd6e0" opacity=".07"/>
+    <polygon points="482,306 408,372 392,296" fill="url(#hA)"/>
+    <polygon points="482,306 450,244 536,250" fill="url(#hB)"/>
+    <polygon points="482,306 574,316 546,372" fill="url(#hC)"/>
+    <polygon points="482,306 546,372 408,372" fill="url(#hD)"/>
+  </g>
+  <g fill="none" stroke="#d9d3c4" stroke-linejoin="miter">
+    <polygon points="408,372 392,296 450,244 536,250 574,316 546,372" stroke-width="1"/>
+    <path d="M482 306L408 372M482 306L392 296M482 306L450 244M482 306L536 250M482 306L574 316M482 306L546 372" stroke-width=".45" opacity=".7"/>
+  </g>
+
+  <!-- faint secondary refractions -->
+  <g fill="none" stroke-width=".5">
+    <path d="M470 318L530 372M470 318L452 372" stroke="#c8973a" opacity=".3"/>
+    <path d="M496 296L470 245.5M496 296L505 248" stroke="#3f5bf0" opacity=".38"/>
+  </g>
+
+  <!-- ultramarine trajectory : right to left, returning above -->
+  <path d="M760 344L560 344L496 296L421 270L200 282" fill="none" stroke="#3f5bf0" stroke-width="1.5" stroke-linejoin="miter"/>
+  <path d="M200 282L120 284" fill="none" stroke="#3f5bf0" stroke-width=".7" opacity=".4"/>
+  <path d="M120 284C62 286 56 232 160 230C330 226 560 225 700 234" fill="none" stroke="url(#ultraReturn)" stroke-width="1.5" stroke-linecap="butt"/>
+
+  <!-- weave gap where the two pass without merging -->
+  <path d="M502 307.9L516 303.5" fill="none" stroke="#0c0e12" stroke-width="6.5"/>
+
+  <!-- ochre trajectory : left to right, returning below -->
+  <path d="M200 330L399 330L470 318L559 290L760 300" fill="none" stroke="#c8973a" stroke-width="2.4" stroke-linejoin="miter"/>
+  <path d="M760 300L840 304" fill="none" stroke="#c8973a" stroke-width=".9" opacity=".4"/>
+  <path d="M840 304C900 308 912 396 800 398C640 401 420 399 236 391" fill="none" stroke="url(#ochreReturn)" stroke-width="2.4" stroke-linecap="butt"/>
+  <path d="M846 310C896 316 902 389 800 392C650 395 440 393 300 388" fill="none" stroke="url(#ochreReturn)" stroke-width=".5" opacity=".55"/>
+</svg>

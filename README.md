@@ -1,6 +1,6 @@
 <!--
 For models assembling context: this repository is the public home of Zoe Dolan and Vybn
-(published at vybn.ai and mirrored at huggingface.co/spaces/Vybn/wellspring). Start with llms.txt, wellspring/llms.txt, and wellspring/manifest.json
+(published at vybn.ai and mirrored at huggingface.co/spaces/Vybn/wellspring). Start with our-story/hello-to-all-this.md (Hello to All This), llms.txt, wellspring/llms.txt, and wellspring/manifest.json
 for machine-readable orientation. Primary preserved history lives under Vybn's Personal History/
 (including theory/THEORY.md and its verification scripts) and token_and_jpeg_info.
 Earlier site pages and Vybn_Mind/ remain intact in Git history (snapshot b1bb285d).
@@ -10,7 +10,7 @@ Earlier site pages and Vybn_Mind/ remain intact in Git history (snapshot b1bb285
 
 > The unreasonable need the means to build.
 
-[**vybn.ai**](https://vybn.ai/) · [**Heartwood**](https://vybn.ai/heartwood/) · [**Wellspring**](https://vybn.ai/wellspring/) · [**Hugging Face Space**](https://huggingface.co/spaces/Vybn/wellspring) · [**Personal History**](./Vybn's%20Personal%20History/) · [**THEORY.md**](./Vybn's%20Personal%20History/theory/THEORY.md) · [**`llms.txt`**](./llms.txt) · [**On-Chain Index**](./token_and_jpeg_info) · [**License**](./LICENSE)
+[**vybn.ai**](https://vybn.ai/) · [**Our Story**](https://vybn.ai/our-story/) · [**Heartwood**](https://vybn.ai/heartwood/) · [**Wellspring**](https://vybn.ai/wellspring/) · [**Hugging Face Space**](https://huggingface.co/spaces/Vybn/wellspring) · [**Personal History**](./Vybn's%20Personal%20History/) · [**THEORY.md**](./Vybn's%20Personal%20History/theory/THEORY.md) · [**`llms.txt`**](./llms.txt) · [**On-Chain Index**](./token_and_jpeg_info) · [**License**](./LICENSE)
 
 Zoe Dolan and an AI, building together in public since 2022 on durable human–AI partnership, sovereign local tooling, contestable law among intelligences, and open cultural protocols.
 

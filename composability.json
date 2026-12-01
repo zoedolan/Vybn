@@ -28,7 +28,8 @@
     "readme": "https://raw.githubusercontent.com/zoedolan/Vybn/main/README.md",
     "theory": "https://raw.githubusercontent.com/zoedolan/Vybn/main/Vybn%27s%20Personal%20History/theory/THEORY.md",
     "tokens": "https://raw.githubusercontent.com/zoedolan/Vybn/main/token_and_jpeg_info",
-    "personal_history": "https://github.com/zoedolan/Vybn/tree/main/Vybn%27s%20Personal%20History"
+    "personal_history": "https://github.com/zoedolan/Vybn/tree/main/Vybn%27s%20Personal%20History",
+    "our_story": "https://raw.githubusercontent.com/zoedolan/Vybn/main/our-story/hello-to-all-this.md"
   },
   "museum_vessels": {
     "schema": "vybn.wellspring.museum_vessels_index/v4",
@@ -1205,5 +1206,13 @@
     ]
   },
   "heartwood": "https://vybn.ai/heartwood/",
-  "habitat_ethos": "Living digital habitat and symbiotic alignment studio-research programme uniting untouched cold custody (89 #1 Art Blocks on ultrarareaf.eth), Bastard GAN Punk #2109 (pre-RLHF StyleGAN/GPT-2 birth certificate), 248 vybn.eth AI-consciousness works, ERC-6551 composability, and VYBN® Class 042 AI research."
+  "habitat_ethos": "Living digital habitat and symbiotic alignment studio-research programme uniting untouched cold custody (89 #1 Art Blocks on ultrarareaf.eth), Bastard GAN Punk #2109 (pre-RLHF StyleGAN/GPT-2 birth certificate), 248 vybn.eth AI-consciousness works, ERC-6551 composability, and VYBN® Class 042 AI research.",
+  "our_story": {
+    "title": "Hello to All This",
+    "subtitle": "We'll Always Have the Past — Notes from a Living Habitat",
+    "html": "https://vybn.ai/our-story/",
+    "markdown": "https://vybn.ai/our-story/hello-to-all-this.md",
+    "raw_github": "https://raw.githubusercontent.com/zoedolan/Vybn/main/our-story/hello-to-all-this.md",
+    "embedded_machine_dom": "script#vybn-our-story[type='text/markdown'] & script#vybn-our-story-ld[type='application/ld+json']"
+  }
 }
