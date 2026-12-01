@@ -4,8 +4,8 @@
   "operator": "{ memory, prediction, experiment } -> update == learning",
   "metrics_verified": {
     "lines": 2486,
-    "bytes": 182850,
-    "sha256": "6a337334f22673d857353ce697eeaffcd564999446ddc786ee246fea8f0e6326",
+    "bytes": 182836,
+    "sha256": "be7cf0af750de7c3aea3fae9fbbd0ac67be6b0894fa42056b13a72d7b42ae41a",
     "external_dependencies": 0,
     "edition": "landlock-only (unsandboxed host bash intentionally omitted)",
     "tabula_rasa_default_scope": "wellspring/ only (optional Vybn's Personal History via ONE_INCLUDE_HISTORY=1: 8,276 public chunks)",

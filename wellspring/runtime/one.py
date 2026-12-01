@@ -2270,7 +2270,7 @@ def self_check() -> dict:
         ph_docs = [t for t in live_m.mem.docs if "Vybn's Personal History/" in t]
         if ph_docs:
             assert any(t.endswith("there_is_room_for_you.txt#500") for t in ph_docs), "Personal History truncated at 400 chunks"
-            assert any(t.endswith("art_projects/the-other-eye.html#0") for t in ph_docs), "Personal History HTML art missing"
+            assert any(t.endswith("theory/THEORY.md#0") for t in ph_docs), "Personal History THEORY.md missing"
             assert any(t.endswith("theory/polar_time_cauchy_result.json#0") for t in ph_docs), "Personal History theory JSON missing"
         assert not any("busybox" in t for t in live_m.mem.docs), "ELF binary leaked into Memory"
         assert not any(t.startswith("Workspace/work/public-stage/") for t in live_m.mem.docs), "public-stage dupes indexed"

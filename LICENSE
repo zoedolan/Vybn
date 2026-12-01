@@ -8,7 +8,7 @@ Unless explicitly stated otherwise in a file header, all source code in this rep
 
 - `wellspring/runtime/one.py` and any code under `wellspring/runtime/`,
 - Python verification and experimental scripts under `Vybn's Personal History/theory/` (`*.py`),
-- Website HTML/CSS/JavaScript markup, interactive visual and audio engines, and studio exhibition or composability interfaces (`index.html`, `wellspring/index.html`, `heartwood/index.html`, and ERC-6551 or storage-proof interface code), excluding embedded third-party visual assets—
+- Website HTML/CSS/JavaScript markup, interactive visual and audio engines, and studio exhibition or composability interfaces (`index.html`, `our-story/index.html`, `wellspring/index.html`, and ERC-6551 or storage-proof interface code), excluding embedded third-party visual assets—
 
 is licensed under the **Apache License, Version 2.0**, including its explicit patent-sharing grant and standard disclaimers of warranty and liability.
 
@@ -22,7 +22,7 @@ Open documentation, orientation files, structured datasets, studio-authored exhi
 - `wellspring/README.md`, `wellspring/llms.txt`, `wellspring/manifest.json`,
 - `wellspring/data/*.json`, `wellspring/data/chapter_01_the_third_thing.md`,
 - `wellspring/runtime/CONSTITUTION.md`, `wellspring/runtime/README.md`,
-- `heartwood/heartwood-cover.png`, `heartwood/heartwood-rings.json`,
+- `our-story/assets/heartwood-living-plate.png`, `our-story/assets/three_blocks_fable.svg`,
 - `Vybn's Personal History/theory/THEORY.md`, and
 - Studio-authored catalog metadata and provenance indices for `ultrarareaf.eth` and `vybn.eth`—
 

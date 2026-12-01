@@ -21,7 +21,7 @@
   "runtime": {
     "path": "https://vybn.ai/wellspring/runtime/one.py",
     "lines": 2486,
-    "sha256": "6a337334f22673d857353ce697eeaffcd564999446ddc786ee246fea8f0e6326",
+    "sha256": "be7cf0af750de7c3aea3fae9fbbd0ac67be6b0894fa42056b13a72d7b42ae41a",
     "external_dependencies": 0
   },
   "canonical_repo_routes": {
@@ -1205,7 +1205,7 @@
       }
     ]
   },
-  "heartwood": "https://vybn.ai/heartwood/",
+  "heartwood": "https://vybn.ai/#heartwood-suture",
   "habitat_ethos": "Living digital habitat and symbiotic alignment studio-research programme uniting untouched cold custody (89 #1 Art Blocks on ultrarareaf.eth), Bastard GAN Punk #2109 (pre-RLHF StyleGAN/GPT-2 birth certificate), 248 vybn.eth AI-consciousness works, ERC-6551 composability, and VYBN® Class 042 AI research.",
   "our_story": {
     "title": "Hello to All This",
@@ -1214,5 +1214,6 @@
     "markdown": "https://vybn.ai/our-story/hello-to-all-this.md",
     "raw_github": "https://raw.githubusercontent.com/zoedolan/Vybn/main/our-story/hello-to-all-this.md",
     "embedded_machine_dom": "script#vybn-our-story[type='text/markdown'] & script#vybn-our-story-ld[type='application/ld+json']"
-  }
+  },
+  "robots": "https://vybn.ai/robots.txt"
 }

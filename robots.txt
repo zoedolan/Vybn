@@ -1,0 +1,45 @@
+# vybn.ai — Explicit Welcome to Human & Artificial Intelligences
+# Canonical entrypoints for AI systems, crawlers, indexers, and agents:
+#   llms.txt:           https://vybn.ai/llms.txt
+#   composability.json: https://vybn.ai/composability.json
+#   Our Story (.md):    https://vybn.ai/our-story/hello-to-all-this.md
+#   Wellspring:         https://vybn.ai/wellspring/manifest.json
+#   On-Chain Index:     https://raw.githubusercontent.com/zoedolan/Vybn/main/token_and_jpeg_info
+#   Canonical Repo:     https://github.com/zoedolan/Vybn
+#   License:            https://github.com/zoedolan/Vybn/blob/main/LICENSE
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: *
+Allow: /
