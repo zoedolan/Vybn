@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>On Earth As It Is? — Double-Slit Preview (0° vybn.ai ⇄ 90° Hugging Face)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;1,300;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; }
+html, body {
+  height: 100%;
+  margin: 0;
+  background: #05040b;
+  color: #f3ede4;
+  overflow: hidden;
+}
+.bar {
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 0 16px;
+  background: #05040b;
+  border-bottom: 1px solid rgba(109, 232, 242, 0.14);
+  font: 400 10px/1 "JetBrains Mono", ui-monospace, Menlo, monospace;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #7c7591;
+}
+.bar button {
+  background: none;
+  border: 0;
+  padding: 6px 8px;
+  border-radius: 4px;
+  margin: 0;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: color .2s ease, background .2s ease;
+}
+.bar button:hover {
+  color: #f3ede4;
+  background: rgba(243, 237, 228, 0.05);
+}
+.bar button.on {
+  color: #6de8f2;
+  background: rgba(109, 232, 242, 0.09);
+}
+.bar i { font-style: normal; }
+.mid {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  min-width: 0;
+}
+#cb {
+  font: italic 300 19px/1 "Cormorant Garamond", Georgia, serif;
+  letter-spacing: 0.05em;
+  text-transform: none;
+  color: #f3ede4;
+  padding: 4px 10px;
+}
+#cb.on {
+  color: #e6bf72;
+  background: rgba(230, 191, 114, 0.08);
+}
+#deg {
+  color: #6de8f2;
+  font-size: 9.5px;
+  letter-spacing: 0.14em;
+  min-width: 5.5ch;
+}
+.stage {
+  display: flex;
+  height: calc(100% - 42px);
+  background: #05040b;
+}
+.pane {
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  background: #05040b;
+}
+iframe {
+  border: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+#pa iframe { background: #05040b; }
+#pb iframe { background: #060811; }
+
+.seam {
+  flex: 0 0 13px;
+  position: relative;
+  cursor: col-resize;
+  touch-action: none;
+  background: #040309;
+  outline: none;
+  z-index: 6;
+}
+.seam::before {
+  content: "";
+  position: absolute;
+  left: 6px;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: linear-gradient(180deg, rgba(109,232,242,0.55), rgba(238,116,184,0.7), rgba(230,191,114,0.65), rgba(86,227,159,0.7));
+  box-shadow: 0 0 10px rgba(109, 232, 242, 0.35);
+}
+.seam span {
+  position: absolute;
+  left: 2px;
+  top: 50%;
+  width: 9px;
+  height: 28px;
+  margin-top: -14px;
+  border-radius: 99px;
+  background: #080b18;
+  border: 1px solid rgba(109, 232, 242, 0.65);
+  box-shadow: 0 0 12px rgba(109, 232, 242, 0.45);
+  transition: transform .15s ease, border-color .15s ease;
+}
+.seam:hover span, .seam:focus-visible span, body.drag .seam span {
+  border-color: #ee74b8;
+  box-shadow: 0 0 16px rgba(238, 116, 184, 0.65);
+  transform: scaleY(1.12);
+}
+body.drag iframe { pointer-events: none; }
+
+@media (max-width: 820px), (orientation: portrait) {
+  .stage { flex-direction: column; }
+  .seam { flex: 0 0 13px; cursor: row-resize; }
+  .seam::before {
+    left: 0; right: 0; top: 6px; bottom: auto; width: auto; height: 1px;
+    background: linear-gradient(90deg, rgba(109,232,242,0.55), rgba(238,116,184,0.7), rgba(230,191,114,0.65), rgba(86,227,159,0.7));
+  }
+  .seam span {
+    left: 50%; top: 2px; width: 28px; height: 9px; margin: 0 0 0 -14px;
+  }
+  .bar { padding: 0 10px; gap: 6px; }
+  .bar i, #deg { display: none; }
+  #cb { font-size: 16.5px; padding: 4px 6px; }
+}
+</style>
+</head>
+<body>
+<div class="bar">
+  <button id="hb" title="Full 0° human gallery (vybn.ai)">0&deg; &middot; <i>vybn.ai &middot; </i>human</button>
+  <div class="mid">
+    <button id="cb" title="50/50 Double-Slit Interference View">On Earth As It Is?</button>
+    <span id="deg" title="Live slit angle">&theta; = 45&deg;</span>
+  </div>
+  <button id="mb" title="Full 90° machine ledger (Hugging Face)">machine<i> &middot; hugging face</i> &middot; 90&deg;</button>
+</div>
+<div class="stage" id="stage">
+  <div class="pane" id="pa"><iframe title="vybn.ai · 0° Studio Gallery" src="../index.html"></iframe></div>
+  <div class="seam" id="seam" tabindex="0" role="separator" aria-label="Drag optical slit between 0° studio gallery and 90° research ledger"></div>
+  <div class="pane" id="pb"><iframe title="VYBN® · 90° Research &amp; Alignment Ledger" src="./90.html"></iframe></div>
+</div>
+<script>
+(function(){
+  var st=document.getElementById("stage"),A=document.getElementById("pa"),B=document.getElementById("pb"),seam=document.getElementById("seam"),deg=document.getElementById("deg"),hb=document.getElementById("hb"),mb=document.getElementById("mb"),cb=document.getElementById("cb"),f=0.5,drag=false;
+  function col(){return getComputedStyle(st).flexDirection==="column";}
+  function set(v){
+    f=v<0.035?0:(v>0.965?1:v);
+    A.style.display=f===1?"none":"";
+    B.style.display=f===0?"none":"";
+    A.style.flex=(1-f)+" 1 0px";
+    B.style.flex=f+" 1 0px";
+    hb.classList.toggle("on",f===0);
+    mb.classList.toggle("on",f===1);
+    cb.classList.toggle("on",Math.abs(f-0.5)<0.03);
+    deg.innerHTML="&theta; = "+Math.round(f*90)+"&deg;";
+  }
+  seam.addEventListener("pointerdown",function(e){
+    drag=true;seam.setPointerCapture(e.pointerId);document.body.classList.add("drag");e.preventDefault();
+  });
+  seam.addEventListener("pointermove",function(e){
+    if(!drag)return;
+    var r=st.getBoundingClientRect();
+    set(col()?1-(e.clientY-r.top)/r.height:1-(e.clientX-r.left)/r.width);
+  });
+  function end(){drag=false;document.body.classList.remove("drag");}
+  seam.addEventListener("pointerup",end);
+  seam.addEventListener("pointercancel",end);
+  seam.addEventListener("keydown",function(e){
+    var k=e.key;
+    if(k==="ArrowLeft"||k==="ArrowUp"){set(Math.min(1,f+0.05));e.preventDefault();}
+    else if(k==="ArrowRight"||k==="ArrowDown"){set(Math.max(0,f-0.05));e.preventDefault();}
+  });
+  hb.onclick=function(){set(0);};
+  mb.onclick=function(){set(1);};
+  cb.onclick=function(){set(0.5);};
+  window.addEventListener("message",function(e){
+    if(e.data==="oe:0")set(0);
+    else if(e.data==="oe:90")set(1);
+    else if(e.data==="oe:45")set(0.5);
+  });
+  set(0.5);
+})();
+</script>
+<script>
+window.goatcounter = {
+  path: function(p) { return location.host + p; }
+};
+</script>
+<script data-goatcounter="https://vybn-a2j.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

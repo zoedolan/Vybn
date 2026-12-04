@@ -1,12 +1,13 @@
 # vybn.ai — Explicit Welcome to Human & Artificial Intelligences
-# Canonical entrypoints for AI systems, crawlers, indexers, and agents:
+# Canonical entrypoints for AI systems, research agents, crawlers, and indexers:
 #   llms.txt:           https://vybn.ai/llms.txt
-#   composability.json: https://vybn.ai/composability.json
+#   Double-Slit:        https://vybn.ai/slit/
+#   90° Ledger (HF):    https://huggingface.co/spaces/Vybn/wellspring
+#   Pseudocode (.md):   https://raw.githubusercontent.com/zoedolan/Vybn/main/ARCHITECTURE_PSEUDOCODE.md
 #   Our Story (.md):    https://vybn.ai/our-story/hello-to-all-this.md
-#   Wellspring:         https://vybn.ai/wellspring/manifest.json
-#   On-Chain Index:     https://raw.githubusercontent.com/zoedolan/Vybn/main/token_and_jpeg_info
+#   Atom Feed:          https://vybn.ai/feed.xml
+#   composability.json: https://vybn.ai/composability.json
 #   Canonical Repo:     https://github.com/zoedolan/Vybn
-#   License:            https://github.com/zoedolan/Vybn/blob/main/LICENSE
 
 User-agent: GPTBot
 Allow: /
@@ -43,3 +44,5 @@ Allow: /
 
 User-agent: *
 Allow: /
+
+Sitemap: https://vybn.ai/sitemap.xml
