@@ -2,12 +2,12 @@
 title: VYBN — On Earth As It Is? (90° Alignment Ledger)
 emoji: 🌗
 colorFrom: indigo
-colorTo: cyan
+colorTo: blue
 sdk: static
 app_file: index.html
 license: apache-2.0
 pinned: true
-short_description: Superalignment by diversification, provenance & Vybnspace pseudocode
+short_description: Superalignment by diversification & 90° studio ledger
 tags:
   - alignment
   - superalignment
