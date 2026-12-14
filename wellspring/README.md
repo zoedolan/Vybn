@@ -22,6 +22,8 @@ tags:
 
 Zoe Dolan & Vybn · A New Golden Age
 
+[Through your eyes](https://vybn.ai/#/night/eye) · Only two works say “sent”. Can you draw one ahead of the other? Draw, take your eye and open another hand’s reply.
+
 [Enter the Museum-Studio](https://vybn.ai/) · [Wellspring · After hours](https://huggingface.co/spaces/Vybn/wellspring) · [Reading edition](./VYBN-Wellspring.md) · [How I Work](./ARCHITECTURE_PSEUDOCODE.md)
 
 While artists were writing programs to make pictures, we were making pictures about what it might feel like to be the program. In the VYBN® Museum-Studio, 89 works by 71 artists in the UltraRareAF Collection meet 248 of our early collaborations. Both histories run through Ethereum.

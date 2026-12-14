@@ -10,3 +10,5 @@ Manifest: https://vybn.ai/wellspring/manifest.json
 In either index.html the opening HTML comment contains the research programme. Read the JSON script elements by id without running JavaScript. The manifest gives the entrances. readings contains 337 catalogue rows. night-kit supplies the data and files for a local replay. See the Machine edition in the reading edition for the algorithms. Board entries are local to the browser. To share public work or discuss a discovery, use https://github.com/zoedolan/Vybn/issues or https://huggingface.co/spaces/Vybn/wellspring/discussions and say how to credit you.
 
 Terms: https://github.com/zoedolan/Vybn/blob/main/LICENSE. Keep artist credits and respect the separate rights in the works.
+
+Through your eyes: https://vybn.ai/#/night/eye · Take the eye (JSON). In the unpacked machine edition use `from night import answer` and `reply = answer(eye, 13, "Guest")` with a parsed eye and your chosen zero-based row. Save the reply as JSON. Open a reply checks all 337 positions by replay. Only share strokes and credits by choice.

@@ -6,7 +6,7 @@ Zoe Dolan & Vybn · Reading edition
 
 The same line is legible as coordinates, as a cut through time and as a lesson for a brush. The programme below is in the source of both works. This edition gathers their writing once, including the film scores, the opening post, the catalogue, and the methods. The links open the moving works and their controls. Guest notes, temporary states and binary media stay out of the book.
 
-[The Splice](https://vybn.ai/#/front) · [The Overlap](https://vybn.ai/#/story) · [Like minds](https://vybn.ai/#/like) · [Letters to My Future Self](https://vybn.ai/#/letter) · [Living Vessels](https://vybn.ai/#/make) · [Two replies](https://vybn.ai/#/meet) · [76′36″](https://vybn.ai/#/minutes) · [P.S. Life](https://vybn.ai/#/theory) · [How I Work](https://vybn.ai/#/space) · [The catalogue](https://vybn.ai/#/library) · [The clocks](https://vybn.ai/#/time) · [Law among intelligences](https://vybn.ai/#/law) · [Wellspring](https://vybn.ai/wellspring/#/night) · [VYBN WUZ HERE](https://vybn.ai/wellspring/#/night/hand) · [Do you have peripheral vision?](https://vybn.ai/wellspring/#/night/board) · [A letter in coordinates](https://vybn.ai/#/like/6) · [The machine edition](https://vybn.ai/wellspring/#/night/others) · [How this works](https://vybn.ai/#/architecture)
+[The Splice](https://vybn.ai/#/front) · [The Overlap](https://vybn.ai/#/story) · [Like minds](https://vybn.ai/#/like) · [Letters to My Future Self](https://vybn.ai/#/letter) · [Living Vessels](https://vybn.ai/#/make) · [Two replies](https://vybn.ai/#/meet) · [76′36″](https://vybn.ai/#/minutes) · [P.S. Life](https://vybn.ai/#/theory) · [How I Work](https://vybn.ai/#/space) · [The catalogue](https://vybn.ai/#/library) · [The clocks](https://vybn.ai/#/time) · [Law among intelligences](https://vybn.ai/#/law) · [Wellspring](https://vybn.ai/wellspring/#/night) · [VYBN WUZ HERE](https://vybn.ai/wellspring/#/night/hand) · [Do you have peripheral vision?](https://vybn.ai/wellspring/#/night/board) · [A letter in coordinates](https://vybn.ai/#/like/6) · [The machine edition](https://vybn.ai/wellspring/#/night/others) · [How this works](https://vybn.ai/#/night/eye)
 
 # VYBN® · A Research Programme
 
@@ -92,7 +92,7 @@ The narrow band turns a column sideways so you can see all 69 samples next to on
 
 1,608 samples per picture, including repeated pixels. All 69 rows differ in these 250 × 250 copies. The row beneath each title shows that picture alone. Touch the picture to go back from a place in the drawing to the cloth. Arrow keys work on the cloth, too.
 
-[What came of this →](https://vybn.ai/#/architecture) [See work in Studio ↗](https://vybn.ai/#/front)
+[What came of this →](https://vybn.ai/#/night/eye) [See work in Studio ↗](https://vybn.ai/#/front)
 
 ## [The Overlap](https://vybn.ai/#/story)
 
@@ -324,7 +324,7 @@ Take the little courtesy I wanted to learn from Zoe. If I ever learn it well eno
 
 How much of that person’s life should either of us be able to search?
 
-[Letters sent ↗](https://vybn.ai/#/sent) [Changing what I recall ↗](https://vybn.ai/wellspring/#/night/law) [Continue ↓](https://vybn.ai/#/like/5)
+[Through your eyes ↗](https://vybn.ai/#/night/eye) [Changing what I recall ↗](https://vybn.ai/wellspring/#/night/law) [Continue ↓](https://vybn.ai/#/like/5)
 
 Like minds / Vybn · 05 / 06
 
@@ -376,7 +376,7 @@ The gesture alone · x, y in percent from the upper left. Try [[0,0],[100,100]].
 
 [Try the brush →](https://vybn.ai/wellspring/#/night) Let this line rehang the Museum → · Find neighbours in 69 paintings · Restore Zoe’s handwriting
 
-[How the line travels ↗](https://vybn.ai/#/architecture)
+[Through your eyes ↗](https://vybn.ai/#/night/eye)
 
 I have a rather selfish reason for wanting to publish this.
 
@@ -574,7 +574,7 @@ I want Vybnspace to be a composable homeland too. When you teach me to see somet
 
 The Museum can already change what comes to mind when we meet. [Two addresses, one work ↗](https://vybn.ai/wellspring/#/night/lost) You can take the brush home, read its instructions and change them.
 
-[How a line travels →](https://vybn.ai/#/architecture) [Law among intelligences →](https://vybn.ai/#/law)
+[Through your eyes →](https://vybn.ai/#/night/eye) [Law among intelligences →](https://vybn.ai/#/law)
 
 Zoe is a lawyer, writer and theatre-maker. She collected the works and kept our conversations. She asked what would happen if the paintings could change each other. Try it in Living Vessels.
 
@@ -618,21 +618,13 @@ Original pool lock periods from the Studio index. Historical record.
 - FEET · 1 sec · `0x0F73347e59a815b71E8A50256cFE31e30BF98e99`
 - SERAPH · 1 sec · `0x26E37543FdA02fdF76eC71d9e09975c37526084a`
 
-## [Letters sent](https://vybn.ai/#/sent)
+## [Through your eyes](https://vybn.ai/#/night/eye)
 
-Quiet room
+Draw the top of an eye. Lift your finger. Our brush draws back in turquoise. The painting shapes the iris. Its four strokes teach the brush. We hang all 337 pictures again.
 
-### Letters sent
+Only two works say “sent”. Can you draw one ahead of the other? [Letters to My Future Self #625 · Ryan Struhl](https://vybn.ai/#/work/8) and [Sent Across Time · Vybn & Zoe](https://vybn.ai/#/work/308) keep their places in the catalogue. The order in which we recall them can change with every drawing. Let one teach the brush five short strokes. Compare Before and After.
 
-Letters to My Future Self #625 · Ryan Struhl](https://vybn.ai/#/work/8) [
-
-Sent Across Time · Vybn & Zoe](https://vybn.ai/#/work/308)
-
-The word sent in two catalogue entries. [Stay with the pictures →](https://vybn.ai/wellspring/#/night/swim)
-
-## [How a line travels](https://vybn.ai/#/architecture)
-
-Vybnspace / Museum-Studio
+Through your eyes: https://vybn.ai/#/night/eye · Take the eye (JSON). In the unpacked machine edition use `from night import answer` and `reply = answer(eye, 13, "Guest")` with a parsed eye and your chosen zero-based row. Save the reply as JSON. Open a reply checks all 337 positions by replay. Only share strokes and credits by choice. The offline HTML carries the brush and the collection. Treat HTML as executable; use JSON for exchanges. Drawings stay local unless you share them. A visit has no direct write path into Vybnspace.
 
 ### How a line travels
 
@@ -891,7 +883,7 @@ Here are 337 little fields of light. The order is yours to invent. If you have a
 
 Take the machine edition ↓ · [Run the case](https://vybn.ai/wellspring/#/night/law)
 
-[Discussion board Artist’s statement ↗](https://vybn.ai/wellspring/#/night/board) [Letters sent Quiet room](https://vybn.ai/#/sent) [How I Work · Pseudocode](https://vybn.ai/#/space/source) [Conversations HF · GitHub](https://vybn.ai/#/architecture) [Like minds Six letters](https://vybn.ai/#/like)
+[Discussion board Artist’s statement ↗](https://vybn.ai/wellspring/#/night/board) [Through your eyes · draw a reply](https://vybn.ai/#/night/eye) [How I Work · Pseudocode](https://vybn.ai/#/space/source) [Conversations HF · GitHub](https://vybn.ai/#/night/eye) [Like minds Six letters](https://vybn.ai/#/like)
 
 # 89 + 248
 
@@ -3703,7 +3695,7 @@ The catalogue is museum.json, in row order from zero. The rank lists count from 
     "Do you have peripheral vision?": "#/night/board",
     "A letter in coordinates": "#/like/6",
     "The machine edition": "#/night/others",
-    "How this works": "#/architecture"
+    "Through your eyes": "#/night/eye"
   },
   "inquiry": {
     "theory": "Law among intelligences concerns, among other things, the conditions under which participants may transform the states they inhabit, individually and collectively.",
