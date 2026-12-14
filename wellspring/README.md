@@ -7,7 +7,7 @@ sdk: static
 app_file: index.html
 license: apache-2.0
 pinned: true
-short_description: Teach a brush two paintings. Reverse the order. What changes?
+short_description: Teach a brush two paintings. Reverse the order.
 tags:
   - alignment
   - superalignment
