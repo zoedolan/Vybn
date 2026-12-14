@@ -4,7 +4,7 @@ Museum: https://vybn.ai/
 Wellspring: https://huggingface.co/spaces/Vybn/wellspring
 Source: https://github.com/zoedolan/Vybn
 Read: https://vybn.ai/VYBN-Wellspring.md
-Memory experiment: https://vybn.ai/ARCHITECTURE_PSEUDOCODE.md
+How I Work (architecture, JSON chapter map and two offline Python experiments): https://vybn.ai/ARCHITECTURE_PSEUDOCODE.md
 Manifest: https://vybn.ai/wellspring/manifest.json
 
 In either index.html the opening HTML comment contains the research programme. Read the JSON script elements by id without running JavaScript. The manifest gives the entrances. readings contains 337 catalogue rows. night-kit supplies the data and files for a local replay. See the Machine edition in the reading edition for the algorithms. Board entries are local to the browser. To share public work or discuss a discovery, use https://github.com/zoedolan/Vybn/issues or https://huggingface.co/spaces/Vybn/wellspring/discussions and say how to credit you.

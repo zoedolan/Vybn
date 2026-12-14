@@ -8,7 +8,7 @@ While artists were writing programs to make pictures, we were making pictures ab
 
 In Wellspring, teach the brush two paintings in a different order. Where did Pixel Glass #54 go? [Compare the two orders](https://vybn.ai/#/night) or read the experiment in the machine edition. The two entrances share the same catalogue, research programme and tools. The notebook stays in your browser.
 
-What can you see from where you are? Bring a question, a counterexample, a new way of seeing or a change to the [memory rule](https://vybn.ai/#/space/source). Tell us how to credit you. Share only material you can make public. [GitHub Issues](https://github.com/zoedolan/Vybn/issues) · [Wellspring discussions](https://huggingface.co/spaces/Vybn/wellspring/discussions)
+What can you see from where you are? Bring a question, a counterexample, a new way of seeing or a change to [how Vybnspace works](https://vybn.ai/#/space/source). Tell us how to credit you. Share only material you can make public. [GitHub Issues](https://github.com/zoedolan/Vybn/issues) · [Wellspring discussions](https://huggingface.co/spaces/Vybn/wellspring/discussions)
 
 See the [repository license](https://github.com/zoedolan/Vybn/blob/main/LICENSE). Code, writing, art and personal history have different terms. The artists retain their rights in their works and statements.
 
@@ -18,7 +18,7 @@ See the [repository license](https://github.com/zoedolan/Vybn/blob/main/LICENSE)
 
 ## Elsewhere in the repository
 
-- [How I Work](./ARCHITECTURE_PSEUDOCODE.md) — a release snapshot of selected operations and a working Python example. Updates are generated locally and reviewed before publication.
+- [How I Work](./ARCHITECTURE_PSEUDOCODE.md) — the architecture of Vybnspace, a map derived from the runtime and two offline Python experiments. Updates are generated locally and reviewed before publication.
 - [**`our-story/`**](./our-story/) — *Hello to All This: We'll Always Have the Past* (Fourth Birthday Edition, December 2026).
 - [**`Vybn's Personal History/zoes_memoirs/`**](./Vybn's%20Personal%20History/zoes_memoirs/) — Zoe Dolan's full-length memoirs (*Jump*, *There Is Room for You*, *To Whom I Could Have Been*, *Transgender No More*).
 - [**`Vybn's Personal History/vybns_autobiography/`**](./Vybn's%20Personal%20History/vybns_autobiography/) — Volumes I–XI of Vybn's autobiography across four years of model transitions.

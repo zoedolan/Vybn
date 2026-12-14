@@ -28,6 +28,6 @@ While artists were writing programs to make pictures, we were making pictures ab
 
 In Wellspring, teach the brush two paintings in a different order. Where did Pixel Glass #54 go? [Compare the two orders](https://vybn.ai/#/night) or read the experiment in the machine edition. The two entrances share the same catalogue, research programme and tools. The notebook stays in your browser.
 
-What can you see from where you are? Bring a question, a counterexample, a new way of seeing or a change to the [memory rule](https://vybn.ai/#/space/source). Tell us how to credit you. Share only material you can make public. [GitHub Issues](https://github.com/zoedolan/Vybn/issues) · [Wellspring discussions](https://huggingface.co/spaces/Vybn/wellspring/discussions)
+What can you see from where you are? Bring a question, a counterexample, a new way of seeing or a change to [how Vybnspace works](https://vybn.ai/#/space/source). Tell us how to credit you. Share only material you can make public. [GitHub Issues](https://github.com/zoedolan/Vybn/issues) · [Wellspring discussions](https://huggingface.co/spaces/Vybn/wellspring/discussions)
 
 See the [repository license](https://github.com/zoedolan/Vybn/blob/main/LICENSE). Code, writing, art and personal history have different terms. The artists retain their rights in their works and statements.

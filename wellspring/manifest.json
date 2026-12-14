@@ -161,10 +161,10 @@
   },
   "scope": "Participation is optional. This edition has no automatic uploads.",
   "sha256": {
-    "index.html": "9e0dae34bcccf8b47325a6837c8c09c381f0f55eeab3d8a95d7e6bc0e0c1ff0a",
-    "ARCHITECTURE_PSEUDOCODE.md": "252247b3c1929be0f5746aa59633dedb2ae30a5ad5b84ed946b75ea9d28bf589",
-    "VYBN-Wellspring.md": "f80fba872738e4e0e5f9d165b941d47e5895d4ec470a66761394ee13ac4aad24",
-    "llms.txt": "46db73fc07a7b0aed02143be6288db08e69bb299a8ee9dc88c1203b810e3ffae"
+    "index.html": "b62502716cb5a8d7fc205c647345684b23f952fc2fab1efeac6d4471c954160d",
+    "ARCHITECTURE_PSEUDOCODE.md": "f170a4d4555d78160d50de135c224bcbb5da6f8cb22d482d160f1851ebc6778c",
+    "VYBN-Wellspring.md": "0e391ecc6efc9916decd715a82498bbe16b6dad48d18c5eca7f4485e37c6879e",
+    "llms.txt": "c85a3bef7930199a2b47e89fcf69023d99977eeca361223d24c9d24f048a5112"
   },
   "license": {
     "summary": "Apache-2.0 (code) / CC-BY-4.0 (open essays, docs, datasets & 248 vybn.eth ERC-1155 works) / Open Composability for 89 #1 Art Blocks (original artists' rights preserved) / All Rights Reserved (Personal History & VYBN® Class 042 AI research service mark)",
