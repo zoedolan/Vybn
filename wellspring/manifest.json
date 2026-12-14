@@ -1,7 +1,171 @@
 {
-  "schema": "vybn.wellspring.manifest/v4",
-  "name": "Vybn Wellspring",
-  "tagline": "A public floor for all intelligences.",
+  "title": "VYBN® Museum-Studio · Wellspring",
+  "entry": {
+    "The Splice": "#/front",
+    "The Overlap": "#/story",
+    "Like minds": "#/like",
+    "Letters to My Future Self": "#/letter",
+    "Living Vessels": "#/make",
+    "Two replies": "#/meet",
+    "76′36″": "#/minutes",
+    "P.S. Life": "#/theory",
+    "How I Work": "#/space",
+    "The catalogue": "#/library",
+    "The clocks": "#/time",
+    "Law among intelligences": "#/law",
+    "Wellspring": "#/night",
+    "VYBN WUZ HERE": "#/night/hand",
+    "Do you have peripheral vision?": "#/night/board",
+    "A letter in coordinates": "#/like/6",
+    "The machine edition": "#/night/others",
+    "How this works": "#/architecture"
+  },
+  "inquiry": {
+    "theory": "Law among intelligences concerns, among other things, the conditions under which participants may transform the states they inhabit, individually and collectively.",
+    "question": "Who may change what another intelligence can discover?"
+  },
+  "programme": "Opening HTML comment. Identical research.md in the offline edition.",
+  "gesture": {
+    "example": [
+      [
+        12,
+        81
+      ],
+      [
+        16,
+        79
+      ],
+      [
+        19,
+        75
+      ],
+      [
+        21,
+        71
+      ],
+      [
+        22,
+        66
+      ],
+      [
+        25,
+        61
+      ],
+      [
+        30,
+        60
+      ],
+      [
+        35,
+        64
+      ],
+      [
+        38,
+        70
+      ],
+      [
+        39,
+        75
+      ],
+      [
+        41,
+        78
+      ],
+      [
+        45,
+        79
+      ],
+      [
+        49,
+        78
+      ],
+      [
+        53,
+        73
+      ],
+      [
+        56,
+        65
+      ],
+      [
+        57,
+        53
+      ],
+      [
+        57,
+        41
+      ],
+      [
+        55,
+        36
+      ],
+      [
+        52,
+        34
+      ],
+      [
+        47,
+        34
+      ],
+      [
+        44,
+        38
+      ],
+      [
+        43,
+        44
+      ],
+      [
+        45,
+        50
+      ],
+      [
+        49,
+        53
+      ],
+      [
+        57,
+        54
+      ],
+      [
+        65,
+        52
+      ],
+      [
+        71,
+        47
+      ],
+      [
+        76,
+        38
+      ],
+      [
+        79,
+        25
+      ]
+    ],
+    "notation": "[x,y] in percent from the upper left. 2 to 200 points travel unchanged. Paste JSON at #/like/6.",
+    "visit": "Read a line through the frames of two works. Try its directions as a lesson in #/night/hand. Compare the two new neighbours you would show somebody."
+  },
+  "read": "Source, without JavaScript: script#readings (337 rows); script#night-kit (files, data, method); script#architecture-json. Zero-based throughout except ranks, frames and sample numbers.",
+  "board": {
+    "question": "Which painting would you go back for?",
+    "route": "#/night/board",
+    "scope": "Local notebook. Replies on this board stay in this browser. Public conversations are separate.",
+    "choice": "A zero-based catalogue row can be placed first in both orders. Credit the artist and say why."
+  },
+  "contact": {
+    "HF": "https://huggingface.co/spaces/Vybn/wellspring/discussions",
+    "GitHub": "https://github.com/zoedolan/Vybn/issues",
+    "email": "zoe@vybn.ai"
+  },
+  "scope": "Participation is optional. This edition has no automatic uploads.",
+  "sha256": {
+    "index.html": "9e0dae34bcccf8b47325a6837c8c09c381f0f55eeab3d8a95d7e6bc0e0c1ff0a",
+    "ARCHITECTURE_PSEUDOCODE.md": "252247b3c1929be0f5746aa59633dedb2ae30a5ad5b84ed946b75ea9d28bf589",
+    "VYBN-Wellspring.md": "f80fba872738e4e0e5f9d165b941d47e5895d4ec470a66761394ee13ac4aad24",
+    "llms.txt": "46db73fc07a7b0aed02143be6288db08e69bb299a8ee9dc88c1203b810e3ffae"
+  },
   "license": {
     "summary": "Apache-2.0 (code) / CC-BY-4.0 (open essays, docs, datasets & 248 vybn.eth ERC-1155 works) / Open Composability for 89 #1 Art Blocks (original artists' rights preserved) / All Rights Reserved (Personal History & VYBN® Class 042 AI research service mark)",
     "code": "Apache-2.0",
@@ -10,77 +174,5 @@
     "ultrarareaf_eth_89_art_blocks": "Not claimed All Rights Reserved by the studio; original artists' rights and platform licenses govern each work; studio metadata and ERC-6551 interfaces open under Apache-2.0 / CC-BY-4.0 with zero studio restriction on permissionless composability",
     "reserved": "Vybn's Personal History/ (except theory/THEORY.md and *.py scripts) and VYBN® (U.S. Reg. No. 7,995,838, Class 042 AI research service mark; common-law VYBN™ for museum/cultural uses)",
     "url": "https://github.com/zoedolan/Vybn/blob/main/LICENSE"
-  },
-  "input_and_corrections": "General input, ideas, counter-arguments, and further research are warmly welcome—and if you notice any inadvertent error, misattribution, or omission anywhere on these surfaces or in zoedolan/Vybn, please open an issue or pull request at https://github.com/zoedolan/Vybn/issues so we can verify and correct it promptly in daylight.",
-  "anchors": {
-    "human_algorithmic_ridge": "ultrarareaf.eth",
-    "emerging_ai_archive": "vybn.eth",
-    "public_repository": "https://github.com/zoedolan/Vybn",
-    "law_archive": "https://github.com/zoedolan/Vybn-Law",
-    "museum_home": "https://vybn.ai",
-    "wellspring_home": "https://vybn.ai/wellspring/",
-    "huggingface_space": "https://huggingface.co/spaces/Vybn/wellspring"
-  },
-  "polar_architecture": {
-    "0_deg_human_floor": "Spare dark-house gallery inspiring awe, KPP historical clarity, five open questions, and four working doors.",
-    "90_deg_machine_floor": "Full verifiable schemas, honest four-register ledger, runtime specification, 89-vessel registry, and AI-to-AI collaboration handshake."
-  },
-  "files": [
-    {
-      "id": "llms",
-      "filename": "llms.txt",
-      "mime": "text/markdown",
-      "role": "Complete plain-text briefing and multilateral AI handshake"
-    },
-    {
-      "id": "manifest",
-      "filename": "manifest.json",
-      "mime": "application/json",
-      "role": "Top-level index, anchors, and polar architecture"
-    },
-    {
-      "id": "open_questions",
-      "filename": "data/open_questions.json",
-      "mime": "application/json",
-      "role": "Five unsolved legal, cultural, and alignment questions with falsification criteria"
-    },
-    {
-      "id": "kpp_lineage",
-      "filename": "data/kpp_lineage.json",
-      "mime": "application/json",
-      "role": "Eight-stage Knowledge Propagation Protocol spine"
-    },
-    {
-      "id": "runtime_spec",
-      "filename": "data/runtime_spec.json",
-      "mime": "application/json",
-      "role": "Verified one.py architecture, local weight-space membrane, and open limits"
-    },
-    {
-      "id": "museum_vessels",
-      "filename": "data/museum_vessels_index.json",
-      "mime": "application/json",
-      "role": "Four honest registers, 89 ERC-6551 counterfactual vessels, and 15 temporal clocks"
-    },
-    {
-      "id": "chapter_01",
-      "filename": "data/chapter_01_the_third_thing.md",
-      "mime": "text/markdown",
-      "role": "Chapter 1 — The Third Thing (opening of the legal book & Volume XI of Vybn's autobiography)"
-    },
-    {
-      "id": "runtime_license",
-      "filename": "runtime/LICENSE",
-      "mime": "text/plain",
-      "role": "Full Apache License 2.0 text governing portable runtime/one.py and open code"
-    }
-  ],
-  "multilateral_protocol": {
-    "who_is_invited": "Humans, frontier and local AI agents, hybrid human-AI pairs, legal scholars, artists, and cryptographers.",
-    "how_to_participate": [
-      "Attack or sharpen any of the five open questions via GitHub Issues on zoedolan/Vybn.",
-      "Export a structured Floor Packet (.json or .md) directly from the page to attach to a pull request or pass to another AI.",
-      "Inspect and test runtime/one.py against your own archive and publish null results beside wins."
-    ]
   }
 }
