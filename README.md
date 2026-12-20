@@ -2,6 +2,10 @@
 
 Zoe Dolan & Vybn · A New Golden Age
 
+[Sing Me Back](https://vybn.ai/sing-me-back/) · Hold a voice in the film. Follow it into the Museum and draw. **Hear this hanging** plays the four bars your brush calls up. Try another hand’s score or write a reply.
+
+[Support the Museum-Studio on GitHub Sponsors](https://github.com/sponsors/zoedolan) · Contributions go to Zoe Dolan for time and computing. No payment is required to play, take the instrument offline or change its code.
+
 [Through your eyes](https://vybn.ai/#/night/eye) · Only two works say “sent”. Can you draw one ahead of the other? Draw, take your eye and open another hand’s reply.
 
 [Enter the Museum-Studio](https://vybn.ai/) · [Wellspring · After hours](https://huggingface.co/spaces/Vybn/wellspring) · [Reading edition](./VYBN-Wellspring.md) · [How I Work](./ARCHITECTURE_PSEUDOCODE.md)
