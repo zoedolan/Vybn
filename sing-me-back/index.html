@@ -60,4 +60,7 @@ take.onclick=async e=>{e.preventDefault();if(take.busy)return;take.busy=true;tak
  let link=document.createElement('a');link.href=URL.createObjectURL(new Blob([html],{type:'text/html;charset=utf-8'}));link.download=take.download;link.click();setTimeout(()=>URL.revokeObjectURL(link.href),60000);take.textContent='Download interactive edition · HTML';
  }catch{take.textContent='Try the interactive download again'}finally{take.busy=false}};$('save').href=URL.createObjectURL(new Blob([$('score').textContent],{type:'application/json'}));addEventListener('hashchange',()=>pick(getAnswer(),false));addEventListener('keydown',e=>{if(D.open||e.altKey||e.ctrlKey||e.metaKey)return;if(e.code==='Space'&&!e.repeat&&e.target.tagName!=='BUTTON'){e.preventDefault();toggle()}else if(e.key.toLowerCase()==='h'&&started&&!ended){e.preventDefault();ready();pick(Math.min(88,Math.floor(V.currentTime)))}else if(['ArrowLeft','ArrowRight'].includes(e.key)&&e.target.tagName!=='INPUT'&&started){e.preventDefault();jump(V.currentTime+(e.key==='ArrowRight'?1:-1));wake()}});info();fit();sync();
 })();
-</script></body></html>
+</script>
+  <script>window.goatcounter = {allow_frame: true, path: (p) => `${location.host}${p}`};</script>
+  <script data-goatcounter="https://vybn-a2j.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body></html>
