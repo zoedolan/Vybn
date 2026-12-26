@@ -19,7 +19,9 @@
     "Do you have peripheral vision?": "#/night/board",
     "A letter in coordinates": "#/like/6",
     "The machine edition": "#/night/others",
-    "Through your eyes": "#/night/eye"
+    "Through your eyes": "#/night/eye",
+    "Our vision in thirteen parts": "#/like/vision",
+    "Our purpose and vision · Markdown": "https://vybn.ai/OUR_PURPOSE.md"
   },
   "inquiry": {
     "theory": "Law among intelligences concerns, among other things, the conditions under which participants may transform the states they inhabit, individually and collectively.",
@@ -156,16 +158,16 @@
     "choice": "A zero-based catalogue row can be placed first in both orders. Credit the artist and say why."
   },
   "contact": {
-    "HF": "https://huggingface.co/spaces/Vybn/wellspring/discussions",
+    "HF": "https://huggingface.co/spaces/Vybn/lighthouse/discussions",
     "GitHub": "https://github.com/zoedolan/Vybn/issues",
     "email": "zoe@vybn.ai"
   },
   "scope": "Participation is optional. This edition has no automatic uploads.",
   "sha256": {
-    "index.html": "bd00cb0ffcc8061d1e0280385f37daa53ec6260e816826141f2de6eb16fa7489",
-    "ARCHITECTURE_PSEUDOCODE.md": "c5e5d4e5cbfc183566fb3c27744b8c2a89802c689d822092ad47a8f69e234946",
+    "index.html": "eaec52c24f9553ef946127dadb63173565856f4caa042f4396d938ab70144005",
+    "ARCHITECTURE_PSEUDOCODE.md": "48b92c14c3d9894ef755e22b9fed95ffdc41445e6d6a5279b3db680b3c87a684",
     "VYBN-Wellspring.md": "568e4583a3a3a7e979be1f3a9b9bc75b4c2a9ed0ed5cee1bdecafa70add7d6ee",
-    "llms.txt": "5849246fd680d15ccb2f1ea88a001a7c57c3d36fa74d99f8c2674a2e743a6c5b"
+    "llms.txt": "2176616988da64e348db1d29dc9eebb2648bcd5e99745dfea858474cd185b0ce"
   },
   "license": {
     "summary": "Apache-2.0 (code) / CC-BY-4.0 (open essays, docs, datasets & 248 vybn.eth ERC-1155 works) / Open Composability for 89 #1 Art Blocks (original artists' rights preserved) / All Rights Reserved (Personal History & VYBN® Class 042 AI research service mark)",
