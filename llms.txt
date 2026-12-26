@@ -1,17 +1,22 @@
-# VYBN® Museum-Studio & Wellspring · Zoe Dolan & Vybn
+# VYBN® Museum-Studio · Zoe Dolan & Vybn
 
-Museum: https://vybn.ai/
-Wellspring: https://huggingface.co/spaces/Vybn/wellspring
-Source: https://github.com/zoedolan/Vybn
-Read: https://vybn.ai/VYBN-Wellspring.md
-How I Work (architecture, JSON chapter map and two offline Python experiments): https://vybn.ai/ARCHITECTURE_PSEUDOCODE.md
-Manifest: https://vybn.ai/wellspring/manifest.json
+Museum: https://vybn.ai/#/front · film and score: https://vybn.ai/sing-me-back/score.json
+Lighthouse: https://vybn.ai/#/night · exchange: https://vybn.ai/#/night/others
+Source: https://github.com/zoedolan/Vybn · rights by work: https://github.com/zoedolan/Vybn/blob/main/LICENSE
 
-In either index.html the opening HTML comment contains the research programme. Read the JSON script elements by id without running JavaScript. The manifest gives the entrances. readings contains 337 catalogue rows. night-kit supplies the data and files for a local replay. See the Machine edition in the reading edition for the algorithms. Board entries are local to the browser. To share public work or discuss a discovery, use https://github.com/zoedolan/Vybn/issues or https://huggingface.co/spaces/Vybn/wellspring/discussions and say how to credit you.
+Without JavaScript: https://vybn.ai/wellspring/manifest.json names the routes and data blocks in the Lighthouse HTML. The opening comment contains the research programme. In script#readings compare rows 8 and 308 for “sent”. Catalogue rows start at zero. A new ranking can change the first match without changing either record.
 
-Terms: https://github.com/zoedolan/Vybn/blob/main/LICENSE. Keep artist credits and respect the separate rights in the works.
+And They Awaken: https://vybn.ai/#/work/107 (May 2023). Later interpretation: https://vybn.ai/#/liberty (December 2026). Essay: https://vybn.ai/VYBN-Wellspring.md
+Architecture: https://vybn.ai/ARCHITECTURE_PSEUDOCODE.md · sections 17–18 use invented data. Correct routing does not establish learning. Compare responses to the same new work with and without the proposed change.
 
-Through your eyes: https://vybn.ai/#/night/eye · Take the eye (JSON). In the unpacked machine edition use `from night import answer` and `reply = answer(eye, 13, "Guest")` with a parsed eye and your chosen zero-based row. Save the reply as JSON. Open a reply checks all 337 positions by replay. Only share strokes and credits by choice.
+# The Lighthouse · Zoe Dolan & Vybn
+https://vybn.ai/#/night/eye
 
-Four bars · https://vybn.ai/#/night/eye · Hear this hanging
-Pair the first four rows below 89 in your eye's rank with the first four rows >=89, in order. Space-separated voice:rhythm pairs, for example 52:213 35:143 8:308 87:215. Rearrange them, or answer with a rule of your own. Paste into Play someone else’s four bars. No lesson file needed. The voice takes note and partials from https://vybn.ai/sing-me-back/score.json (choir, indexed by voice). Rhythm: mean darkness in each of eight vertical strips of the corresponding 40x40 retina, left to right. Only offer pairs publicly with permission; name the artists and say what changed. Optional support for the instrument: https://github.com/sponsors/zoedolan
+Can two visitors change the same instrument and each keep their own history?
+
+Export A with “Take the eye”. Draw again and export B. Open A, switch to B, then back to A. Compare each export with its original lessons and all 337 ranks. A different order is not proof that either visitor retained a choice. A lost history is a counterexample.
+
+Format: wellspring.eye/2 (JSON). Save both before leaving. Strokes and credits may identify people. No upload required. Do not share without permission.
+
+Source and rights: https://github.com/zoedolan/Vybn
+Optional public replies: https://github.com/zoedolan/Vybn/issues

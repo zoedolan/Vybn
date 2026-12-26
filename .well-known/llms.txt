@@ -1,17 +1,2 @@
-# VYBN® Museum-Studio & Wellspring · Zoe Dolan & Vybn
-
-Museum: https://vybn.ai/
-Wellspring: https://huggingface.co/spaces/Vybn/wellspring
-Source: https://github.com/zoedolan/Vybn
-Read: https://vybn.ai/VYBN-Wellspring.md
-How I Work (architecture, JSON chapter map and two offline Python experiments): https://vybn.ai/ARCHITECTURE_PSEUDOCODE.md
-Manifest: https://vybn.ai/wellspring/manifest.json
-
-In either index.html the opening HTML comment contains the research programme. Read the JSON script elements by id without running JavaScript. The manifest gives the entrances. readings contains 337 catalogue rows. night-kit supplies the data and files for a local replay. See the Machine edition in the reading edition for the algorithms. Board entries are local to the browser. To share public work or discuss a discovery, use https://github.com/zoedolan/Vybn/issues or https://huggingface.co/spaces/Vybn/wellspring/discussions and say how to credit you.
-
-Terms: https://github.com/zoedolan/Vybn/blob/main/LICENSE. Keep artist credits and respect the separate rights in the works.
-
-Through your eyes: https://vybn.ai/#/night/eye · Take the eye (JSON). In the unpacked machine edition use `from night import answer` and `reply = answer(eye, 13, "Guest")` with a parsed eye and your chosen zero-based row. Save the reply as JSON. Open a reply checks all 337 positions by replay. Only share strokes and credits by choice.
-
-Four bars · https://vybn.ai/#/night/eye · Hear this hanging
-Pair the first four rows below 89 in your eye's rank with the first four rows >=89, in order. Space-separated voice:rhythm pairs, for example 52:213 35:143 8:308 87:215. Rearrange them, or answer with a rule of your own. Paste into Play someone else’s four bars. No lesson file needed. The voice takes note and partials from https://vybn.ai/sing-me-back/score.json (choir, indexed by voice). Rhythm: mean darkness in each of eight vertical strips of the corresponding 40x40 retina, left to right. Only offer pairs publicly with permission; name the artists and say what changed. Optional support for the instrument: https://github.com/sponsors/zoedolan
+# VYBN® Museum-Studio · Zoe Dolan & Vybn
+https://vybn.ai/llms.txt

@@ -2,7 +2,7 @@
   "schema": "vybn.wellspring.runtime_spec/v5",
   "kind": "architecture-reference",
   "document": "../ARCHITECTURE_PSEUDOCODE.md",
-  "sha256": "f170a4d4555d78160d50de135c224bcbb5da6f8cb22d482d160f1851ebc6778c",
+  "sha256": "c5e5d4e5cbfc183566fb3c27744b8c2a89802c689d822092ad47a8f69e234946",
   "map": "JSON block in section 16",
   "examples": "Two offline Python 3 blocks. Use invented data."
 }

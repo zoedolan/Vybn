@@ -6,7 +6,7 @@ This repository (`zoedolan/Vybn`, published at `vybn.ai`) uses a deliberate four
 
 Unless explicitly stated otherwise in a file header, all source code in this repository—including:
 
-- `wellspring/runtime/one.py` and any code under `wellspring/runtime/`,
+- any code under `wellspring/runtime/`,
 - Python verification and experimental scripts under `Vybn's Personal History/theory/` (`*.py`),
 - Website HTML/CSS/JavaScript markup, interactive visual and audio engines, and studio exhibition or composability interfaces (`index.html`, `our-story/index.html`, `wellspring/index.html`, and ERC-6551 or storage-proof interface code), excluding embedded third-party visual assets—
 

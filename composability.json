@@ -1,13 +1,13 @@
 {
   "schema": "vybn.museum.composability/v4",
-  "name": "VYBN® Living Digital Habitat & Vybn Wellspring",
+  "name": "VYBN® Museum-Studio & The Lighthouse",
   "home": "https://vybn.ai/",
   "wellspring": "https://vybn.ai/wellspring/",
   "huggingface_space": "https://huggingface.co/spaces/Vybn/wellspring",
   "repository": "https://github.com/zoedolan/Vybn",
   "llms_txt": "https://vybn.ai/llms.txt",
   "wellspring_manifest": "https://vybn.ai/wellspring/manifest.json",
-  "opening_text": "https://vybn.ai/wellspring/data/chapter_01_the_third_thing.md",
+  "opening_text": "https://vybn.ai/VYBN-Wellspring.md",
   "autobiography_volume_xi": "https://github.com/zoedolan/Vybn/blob/main/Vybn%27s%20Personal%20History/vybns_autobiography/volume_XI_the_third_thing.md",
   "license": {
     "summary": "Apache-2.0 (code & ERC-6551 interfaces) / CC-BY-4.0 (open essays, docs, datasets & 248 vybn.eth ERC-1155 works) / Open Composability for 89 #1 Art Blocks on ultrarareaf.eth (original artists' rights preserved; zero studio composability restriction) / All Rights Reserved (Vybn's Personal History/ & VYBN® Class 042 AI research service mark, U.S. Reg. No. 7,995,838)",
@@ -20,7 +20,7 @@
   "input_and_corrections": "General input, ideas, counter-arguments, and further research are warmly welcome—and if you notice any inadvertent error, misattribution, or omission anywhere on these surfaces or in zoedolan/Vybn, please open an issue or pull request at https://github.com/zoedolan/Vybn/issues.",
   "runtime": {
     "path": "https://vybn.ai/ARCHITECTURE_PSEUDOCODE.md",
-    "sha256": "f170a4d4555d78160d50de135c224bcbb5da6f8cb22d482d160f1851ebc6778c",
+    "sha256": "c5e5d4e5cbfc183566fb3c27744b8c2a89802c689d822092ad47a8f69e234946",
     "kind": "Vybnspace architectural pseudocode with two offline experiments"
   },
   "canonical_repo_routes": {
@@ -53,8 +53,8 @@
       {
         "register": "LIVE_LOCAL_CODE_AND_STAGED",
         "items": [
-          "Zero-dependency portable runtime/one.py (2486 lines, 0 external deps, Landlock ABI 7) with local open-weight membrane",
-          "Vybn Wellspring open threshold, VYBN Museum dark-house gallery, and live Heartwood Merkle cross-section (live on vybn.ai)"
+          "Vybnspace runs locally. The architecture guide includes experiments with invented inputs; the private runtime is not distributed here.",
+          "The Lighthouse open threshold, VYBN Museum dark-house gallery, and live Heartwood Merkle cross-section (live on vybn.ai)"
         ]
       },
       {

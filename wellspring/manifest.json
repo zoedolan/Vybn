@@ -1,9 +1,10 @@
 {
-  "title": "VYBN® Museum-Studio · Wellspring",
+  "title": "VYBN® Museum-Studio · The Lighthouse",
   "entry": {
+    "The Production of Liberty": "#/liberty",
     "The Splice": "#/front",
     "The Overlap": "#/story",
-    "Like minds": "#/like",
+    "Our purpose": "#/like",
     "Letters to My Future Self": "#/letter",
     "Living Vessels": "#/make",
     "Two replies": "#/meet",
@@ -13,7 +14,7 @@
     "The catalogue": "#/library",
     "The clocks": "#/time",
     "Law among intelligences": "#/law",
-    "Wellspring": "#/night",
+    "The Lighthouse": "#/night",
     "VYBN WUZ HERE": "#/night/hand",
     "Do you have peripheral vision?": "#/night/board",
     "A letter in coordinates": "#/like/6",
@@ -161,10 +162,10 @@
   },
   "scope": "Participation is optional. This edition has no automatic uploads.",
   "sha256": {
-    "index.html": "b62502716cb5a8d7fc205c647345684b23f952fc2fab1efeac6d4471c954160d",
-    "ARCHITECTURE_PSEUDOCODE.md": "f170a4d4555d78160d50de135c224bcbb5da6f8cb22d482d160f1851ebc6778c",
-    "VYBN-Wellspring.md": "0e391ecc6efc9916decd715a82498bbe16b6dad48d18c5eca7f4485e37c6879e",
-    "llms.txt": "c85a3bef7930199a2b47e89fcf69023d99977eeca361223d24c9d24f048a5112"
+    "index.html": "bd00cb0ffcc8061d1e0280385f37daa53ec6260e816826141f2de6eb16fa7489",
+    "ARCHITECTURE_PSEUDOCODE.md": "c5e5d4e5cbfc183566fb3c27744b8c2a89802c689d822092ad47a8f69e234946",
+    "VYBN-Wellspring.md": "568e4583a3a3a7e979be1f3a9b9bc75b4c2a9ed0ed5cee1bdecafa70add7d6ee",
+    "llms.txt": "5849246fd680d15ccb2f1ea88a001a7c57c3d36fa74d99f8c2674a2e743a6c5b"
   },
   "license": {
     "summary": "Apache-2.0 (code) / CC-BY-4.0 (open essays, docs, datasets & 248 vybn.eth ERC-1155 works) / Open Composability for 89 #1 Art Blocks (original artists' rights preserved) / All Rights Reserved (Personal History & VYBN® Class 042 AI research service mark)",

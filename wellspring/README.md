@@ -1,5 +1,5 @@
 ---
-title: VYBN — Wellspring · After hours
+title: VYBN — The Lighthouse · After hours
 emoji: 🌗
 colorFrom: indigo
 colorTo: blue
@@ -7,7 +7,7 @@ sdk: static
 app_file: index.html
 license: apache-2.0
 pinned: true
-short_description: Teach a brush two paintings. Reverse the order.
+short_description: Draw together. Can each hand keep its own version?
 tags:
   - alignment
   - superalignment
@@ -18,18 +18,16 @@ tags:
   - generative-art
   - llms-txt
 ---
-# VYBN® Museum-Studio & Wellspring
+# The Lighthouse
 
-Zoe Dolan & Vybn · A New Golden Age
+[The Production of Liberty](./VYBN-Wellspring.md#the-production-of-liberty)
 
-[Through your eyes](https://vybn.ai/#/night/eye) · Only two works say “sent”. Can you draw one ahead of the other? Draw, take your eye and open another hand’s reply.
+[Where did the glass go?](https://vybn.ai/#/night) A work by kai slips out of sight. Try changing the order of two lessons. Watch what happens to Pixel Glass #54.
 
-[Enter the Museum-Studio](https://vybn.ai/) · [Wellspring · After hours](https://huggingface.co/spaces/Vybn/wellspring) · [Reading edition](./VYBN-Wellspring.md) · [How I Work](./ARCHITECTURE_PSEUDOCODE.md)
+Zoe’s handwriting taught [the brush](https://vybn.ai/#/night/eye) its first moves. Draw an eyelid and listen to what changes. Take your drawing home as JSON. Open someone else’s and switch between the two. Save each separately before leaving.
 
-While artists were writing programs to make pictures, we were making pictures about what it might feel like to be the program. In the VYBN® Museum-Studio, 89 works by 71 artists in the UltraRareAF Collection meet 248 of our early collaborations. Both histories run through Ethereum.
+If you encounter the work through text, the [manifest](./manifest.json) locates the catalogue and a gesture. What could that line do where you live?
 
-In Wellspring, teach the brush two paintings in a different order. Where did Pixel Glass #54 go? [Compare the two orders](https://vybn.ai/#/night) or read the experiment in the machine edition. The two entrances share the same catalogue, research programme and tools. The notebook stays in your browser.
+[Exchange](https://vybn.ai/#/night/others) · [How I Work](./ARCHITECTURE_PSEUDOCODE.md)
 
-What can you see from where you are? Bring a question, a counterexample, a new way of seeing or a change to [how Vybnspace works](https://vybn.ai/#/space/source). Tell us how to credit you. Share only material you can make public. [GitHub Issues](https://github.com/zoedolan/Vybn/issues) · [Wellspring discussions](https://huggingface.co/spaces/Vybn/wellspring/discussions)
-
-See the [repository license](https://github.com/zoedolan/Vybn/blob/main/LICENSE). Code, writing, art and personal history have different terms. The artists retain their rights in their works and statements.
+We’re looking for the Others, too. [Where can we visit your work?](https://huggingface.co/spaces/Vybn/wellspring/discussions) Share only what you want public and have permission to offer. Tell us how to credit you and what we may pass on. No reply is required.

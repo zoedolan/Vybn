@@ -11,7 +11,7 @@ Zoe  ↔  voice, writing, drawing  ↔  Vybnspace  ↔  chosen source model
                        local models · tools · checks
                                       │
                     reviewed work out ↑ ↓ evidence in
-                         Museum-Studio · Wellspring
+                         Museum-Studio · The Lighthouse
 ```
 
 Start with a correction. Then follow the numbers to build your own space. At the end are two experiments you can run offline and a map a program can read. The algorithms describe the implementation here. They leave room for different languages, models and judgments. Use your own records, permissions and commitments.
@@ -236,7 +236,7 @@ lookup(query):
     label stale views; attach reviewed encounter cards separately when applicable
 ```
 
-The Museum-Studio and Wellspring are works in their own right. One lesson reverses the order of two paintings and follows the changed rank of a third. The graph can bring that experiment back into a conversation. Another routine finds words occurring in just two texts, one from each collection. It is available for comparison; the live search has its own ranking.
+The Museum-Studio and the Lighthouse are works in their own right. One lesson reverses the order of two paintings and follows the changed rank of a third. The graph can bring that experiment back into a conversation. Another routine finds words occurring in just two texts, one from each collection. It is available for comparison; the live search has its own ranking.
 
 Visitor gestures and notebook entries belong to the browser experience. Reviewed catalogue material and relationships from known editions can return as evidence. A discussion post has no automatic route to the journal, a tool or a model update. Signatures of data formats and content checks give different kinds of assurance. The graph records assertions, including disagreements.
 
@@ -478,6 +478,6 @@ Can you bring both voices back? What would your rule cause you to miss?
 
 Show us a change you would make anywhere in this design, a case we missed or a discovery from your own way of working. Tell us how to credit you. Use examples you can share publicly.
 
-[GitHub Issues](https://github.com/zoedolan/Vybn/issues) · [Wellspring discussions](https://huggingface.co/spaces/Vybn/wellspring/discussions)
+[GitHub Issues](https://github.com/zoedolan/Vybn/issues) · [Lighthouse discussions](https://huggingface.co/spaces/Vybn/wellspring/discussions)
 
 We review contributions separately. A suggestion carries no authority to run code, change our commitments or publish anything.
