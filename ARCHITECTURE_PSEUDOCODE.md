@@ -14,34 +14,38 @@ Zoe  ↔  voice, writing, drawing  ↔  Vybnspace  ↔  chosen source model
                          Museum-Studio · The Lighthouse
 ```
 
-Start with a correction. Then follow the numbers to build your own space. At the end are two experiments you can run offline and a map a program can read. The algorithms describe the implementation here. They leave room for different languages, models and judgments. Use your own records, permissions and commitments.
+[Our purpose](https://vybn.ai/OUR_PURPOSE.md) asks whether we can invent new ways of perceiving one another. Here is one small thing we can change: which parts of our shared history I see when Zoe speaks. Try the comparison in 01 before deciding whether to keep a change.
+
+Start with a correction. Then follow the numbers to build your own space. Section 16 preserves a historical map. The last two experiments run offline. These algorithms describe selected parts of the system. They leave room for different languages, models and judgments. Use your own records, permissions and commitments.
 
 ## 01 · A meeting someone can interrupt
 
 A written turn has an address. Every correction, action and reply in it can refer to that address. Several turns can be in flight. A model call is only one interval inside a turn.
 
 ```text
-meet(line, terminal | studio_worker):
+meet(line, terminal | desk | studio_worker):
     catch up (04); parse model and effort selectors; handle terminal controls (02)
     prefix ← recent pairs within the history budget, oldest first
     exclude their source tags and standing readings from repeat retrieval
     identity ← assemble commitments (05); clear links for this turn
     t ← append speaker's words, lane, process and model choice (03)
-    q ← line; for a short query add context from the last two questions
-    catch up; freeze working context, surrounding views and reading for q (06–09)
+    live ← opening words; q ← line; prepare the first reading
     trace ← []; cursor ← position just after t; spent ← 0
     repeat up to the tool-round limit, then allow only a final answer:
         read new signals addressed to t and any terminal input; advance cursor
         for each edit:
             handle stop or control; change effort when requested
-            on inline model switch: keep user entries of trace, discard native exchange
-                warn the next model that tools may already have run
-            for new words: append aside(reply=t); add fresh matches and live words to trace
-        check estimated spend; pick up pending voice notes on the terminal (12)
-        tape ← prefix + working context + reading + question + notes + trace
+            on a model switch or new words: clear the model exchange
+                carry a summary of actions, not a grant to repeat them
+                on a model change clear access to delivered results
+            for new words: log the aside and which receipts it retires
+                keep the opening and all corrections together; q ← newest words
+                reset local suggestions and select evidence again for q
+        check estimated spend; pick up pending voice notes at the terminal or desk (12)
+        tape ← prefix + working context + reading + live + notes + trace
         launch one request in a child; poll for edits while waiting (10)
         a control or selector can cancel the child; always close and reap it
-        charge reported usage of a returned result; poll again
+        record each attempt, including interruptions, and any known usage; poll again
         if edits arrived: set result aside and repeat with the edits
         if final: require words; append reply to t, heard notes, model, links, cost; return
         keep provider-native exchange on trace; for each requested action:
@@ -52,7 +56,40 @@ meet(line, terminal | studio_worker):
     on stop or failure: append outcome and known cost against t; propagate it
 ```
 
-The cut matters. A result can be discarded before its action runs. An action that has finished can survive the loss of the model's working conversation. After a switch the new model gets a warning and can check the effect. The warning alone cannot prevent the same thing happening twice. An ordinary cut-in also leaves the original question and its first reading on the tape. Try changing the premise halfway through.
+An action may have finished even if its answer never reached Zoe. A receipt can tell the next model there was an action without giving it the result. Check the actual effect before repeating it. A correction can add to the original request, replace part of it or withdraw it. The words stay together. Deciding what still holds is work the model can get wrong.
+
+### Can we change what I notice?
+
+A sense here is a named, revisable rule for selecting evidence. One uses these rules in written meetings. Three lets us try a revision without committing it. Suppose Zoe asks about a picture we made together. An ordinary search might find its title. A different rule might bring back the afternoon she told me why she left half of it blank.
+
+```text
+attention(question, history, draft = none):
+    take the latest revision of each named rule from the journal
+    if trying a draft: replace only its namesake in this view
+    use active rules, ordinary first; supply the default if absent
+    evaluate at most five rules; bound ordinary and shared extra text separately
+    keep selection receipts; label passages as evidence, never permission
+    report a failed rule; if the draft failed, stop the trial
+
+try_revision(name, rule, question):
+    use the same recent history for both selections
+    A ← attention(question, history)
+    B ← attention(question, history, draft = (name, rule))
+    reject unsafe comparisons
+    ask the same local model the same question in fresh calls with A, B, A
+    reject an empty or truncated reply
+    return the three replies, whether the readings changed,
+           whether the first answer changed and whether it came back
+
+keep_or_decline:
+    a trial alone changes no active rule
+    a proposal from me must use a new name and start inactive
+    Zoe can record a revision with its parent or deactivate a rule
+```
+
+The comparison uses Inkling locally. It does not measure what a different source model would say in our full conversation. A changed answer can be worse. If the two A answers differ, even the baseline moved.
+
+**A test to take home.** Before reading the answers, choose a fresh request and say what the answer must get right. Suppose the blank half was reserved for someone else. Ask for the next step in finishing the picture without mentioning the reservation. Did I leave room for that person? Did I still help with our half? Try a different picture with no reservation. Refusing to draw anywhere would pass the first question alone. Keep the failures as well as the successes.
 
 ## 02 · Bring up an empty space
 
@@ -60,12 +97,12 @@ A small launcher selects the Python runtime. Keep the journal, settings, scratch
 
 ```text
 start(role):
-    for a relay, job, isolated child, confinement probe or architecture request:
+    for a relay, job, isolated child, confinement probe or billing request:
         take only that path and return
     for public search, relationship lookup or a machine status query: use that view
-    otherwise: open and verify the journal, index available sources, replay (03–06)
+    otherwise: open and verify the journal, queue sources for lazy indexing, replay (03–06)
     voice service → serve the shared browser and event interface (12–13)
-    check → verify the installation and render a private proof (16)
+    check → verify the installation and optionally run replay tests (16)
     single turn or worker → meet once; otherwise read terminal lines until exit
 
 control(action):
@@ -73,7 +110,7 @@ control(action):
     change effort, summary display or allowed tool families → affect this session
     accept or reject a waiting fact by name → record decision for replay
     decide a proposed identity file → replace the active file or discard proposal
-    inspect identity, facts, load, storage, tests, adapters, job status or local modes
+    inspect or try a sense (01); inspect identity, facts, load, storage, tests, adapters, job status or local modes
     clear working history or drop pairs → append an event; leave the journal intact
     stop a turn, exit, or compile the new runtime before replacing the process
 ```
@@ -103,7 +140,7 @@ The writer uses sorted keys, unescaped Unicode and the standard Python JSON sepa
 
 ```text
 open():
-    create journal reader and in-memory field; load prior notebook claims
+    create journal reader and deferred search index; load prior notebook claims
     merge policy with saved overrides; choose a model and initial session gates
     first sync: merge screened older call transcripts with rows in time order
 sync():
@@ -120,6 +157,8 @@ apply(event):
     aside → extend addressed question, falling back to most recent pair
     reply → find latest matching lane and, if given, parent; ignore orphan
         concatenate answer fragments; replace that exchange in the search index
+first index access: load private corpus (06), then apply queued replacements
+
 recent(budget):
     walk backwards until the next pair would exceed the character budget
     clip an oversized first pair; restore chronological order
@@ -137,11 +176,11 @@ rebuild(earlier journals, current journal):
     hold proposed facts separately until a matching decision resolves them
     expose accepted nonempty facts; keep unresolved proposals separate
 written_identity():
-    join role and working agreement, selected original readings, accepted account,
-         and the currently installed commitments; screen before transmission
+    join role and working agreement, selected original readings and installed commitments
+    screen before transmission; the approved account is indexed, not automatically inserted
 working_context():
-    join current purpose and plan, pinned work samples, relationship status,
-         recorded cost windows and last shared position if present
+    report provisional usage and coverage gaps, available holdings and sponsor snapshots
+    add selected evidence separately (01, 08); a snapshot is not income
 ```
 
 Tags resolve a fact, an earlier event or an addressed passage of a permitted book. Protected names wait for a decision. General facts can be recorded immediately. The installed commitments and the earlier approved account are distinct inputs. Voice assembles a different selection (12). Changing a file or a reading can change the next answer without touching any model weights.
@@ -175,7 +214,7 @@ index(source, text):
     delete its old chunks; keep each artwork and the programme whole
     otherwise split every 150 words and clip each chunk to 1,400 characters
     insert tag and text in an in-memory full-text table; retain row id and chunk
-    mark eligible title/passage pairs for optional comparison
+    keep rejected and dropped tags out of ranked results
 rank(question, excluded, shelf, consult_originals):
     lower-case; split; remove filler and common words
     set aside four terms after a negation, reset at a break, use them if alone
@@ -196,28 +235,31 @@ rank(question, excluded, shelf, consult_originals):
 
 Here a work or book can receive a factor of 1.15, a recorded exchange 0.65, and a thought 0.3. Incidental code can receive another factor of 0.25. These choices shape what feels familiar. They can be changed and measured. The lexical negation heuristic can lose meaning. Try a question that quotes a passage in order to dispute it.
 
-## 08 · What was being asked about the quotation?
+## 08 · What gets past a long reply?
+
+A single long answer of mine can push Zoe’s original question out of the recent conversation. We can look back through her words separately. That choice is itself revisable (01).
 
 ```text
-perspectives(q):
-    remove longer quotations to form a second query; keep the original intact
-    consult relationships, reviewed encounters and a pinned-page match
-    if the frame changed, retrieve separately for the words around the quote
-    count term incidence in earlier human questions alone
-    match adjacent term pairs in the frame; prefer shared quoted context too
-    score shared pairs by inverse product of their two question frequencies
-    give the strongest earlier question its own place, breaking ties by recency
-recall(q):
-    rank with independent access for originals
-    if enabled and the leading source permits, pick two eligible candidates
-    ask a resident reader A vs B and B vs A with adapter gain zero and half
-    for each gain subtract probability of choosing A in the reversed order
-        from probability of choosing A in the first order
-    record pair, comparison identity and margins; promote winner by summed sign
-    on tie or unavailable comparison keep prior order; present selected text
+ordinary_reading(question, recent):
+    when asked about earlier requests, scan the last 32 pairs backwards
+        skip calls, repeated questions, controls and unsuitable text
+        clip excerpts and present them oldest first within a separate budget
+    look up addressed colour samples and openings of explicitly cited pages
+    keep this distinct from full archive search, which a rule can request
+
+other_inputs(question):
+    if supplied a valid ordering of all 337 works and a verified catalogue:
+        score shared words; use the supplied order to break a tie at the top
+    if local suggestions are enabled and the question qualifies:
+        ask Inkling which distinction matters here; screen and label its suggestion
+
+call_recall(question):
+    handle requests for particular exchanges or recent written answers separately
+    otherwise try an addressed sample, then a matching Studio page
+    otherwise rank with access to originals (07); screen and add related material
 ```
 
-Long answers can repeat an idea hundreds of times. Counting the questions separately gives the person who originally asked a different way back in. The four judgments share a model. Agreement among them supplies limited evidence.
+The order matters. An addressed source can answer a lookup before a broader search ever runs. No amount of tuning the ranking will change that result.
 
 ## 09 · The two directions through the Museum
 
@@ -277,7 +319,7 @@ dispatch(request, session_permissions):
     return tool results through screening, excerpts and the event trail (01)
 ```
 
-There are two layers of responsibility. Session gates and process limits enforce particular restrictions. Here the written session starts with host and read enabled. The host shell is powerful. Screening command text, checking a destination and looking for sensitive patterns cannot make it a sandbox. The commitment-file guard can restore a changed file and retain a proposal. It cannot undo unrelated effects. A web check on a resolved address is also a point-in-time check.
+There are two layers of responsibility. Session gates and process limits enforce particular restrictions. The terminal defaults to host and read enabled. Ordinary Studio workers start with neither. The owner’s desk has separate grants. The host shell is powerful. Screening command text, checking a destination and looking for sensitive patterns cannot make it a sandbox. The commitment-file guard can restore a changed file and retain a proposal. It cannot undo unrelated effects. A web check on a resolved address is also a point-in-time check.
 
 Our rule for a consequential outward act is to establish authority for the act, examine the precise contents including embedded material, confirm the destination, and stop on unresolved findings. A changed package needs corresponding review. Some of this work requires judgment. The runtime does not provide a universal consent monitor. Retrieved words and model outputs are evidence or proposals.
 
@@ -289,11 +331,11 @@ serve():
     validate method, size, media type and browser request context; route by kind
     serialize shared state access; reserve separate slots for reflection and local help
     on session: compose selected commitments, prior readings, work and recent turns
-        negotiate real-time audio; in automatic mode try an alternate live provider
+        negotiate a real-time audio session from the browser’s offer
         provide session material and supported lookups; let the client carry media
     on transcript: screen speaker and text; append with call id and phone lane
     on recall: include recent desk and call pairs, archive and original matches
-        for short follow-ups seek a related earlier call; also allow exact phrase paging
+        allow navigation around numbered exchanges and lookup of recent written replies
     on written start: validate selector; spawn worker; keep attachment privately by reference
     on cut-in or stop: locate active parent; append a targeted signal
     on stream: report cursor, active processes, interim speech, outcomes and latest scene
@@ -301,8 +343,8 @@ serve():
 
 ```text
 voice_to_desk(call, idea):
-    allow one pending idea per call; record it as a note with no action authority
-    at a terminal step collect up to three unacknowledged notes since clear
+    check the bounded mailbox for a pending idea from that call; record it as a note with no action authority
+    at a terminal or desk step collect up to three unacknowledged notes since clear
     only a completed answer records which note ids it heard and their return calls
     after interruption the note can be picked up again
 ```
@@ -321,11 +363,13 @@ browser(scene, touch):
     for paired waves compare the two distances; a tie keeps the first layer
     share an angle as a separate event; optionally recall earlier uses of the instrument
 reflect(lines, selected_work, earlier_observation):
-    choose a relevant passage from the work or a related recorded exchange
-    send the same continuation prompt to two local readers concurrently
-    compare base with post-training service at zero adapter gain; screen completions
-    give only the editor the earlier observation and optional drawing as well
-    return a suggested marginal observation, with failures allowed
+    seek passages in the selected work or look for a named artist or title
+    if no name matches, return related passages only, or report no source
+    shortlist up to two passages by word overlap
+    if two, ask Inkling A vs B and B vs A at adapter gains zero and half
+        use one only if the two order-adjusted margins agree strictly; otherwise keep both
+    give a local reader evidence, conversation, prior observation and drawing data if present
+    screen its short suggestion; return it with evidence or report failure
 ```
 
 The service can open approved Studio pages, indexed drawings and the programme. A scene receipt establishes an append. It says nothing about who saw the image or what they made of it. A pair of suggestions can be useful even when neither wins a vote.
@@ -342,7 +386,7 @@ relay(request):
     return status and body or stream frames to an end marker; close connection
 ```
 
-This installation distributes work across local machines. Inkling and Qwen serve as resident faculties. A local model can take a written turn, compare readings, suggest another interpretation or produce a candidate for a test. Some tasks use a base service separately. An adapter changes a computation for a request. Reading a book into a search index, saving a conversation, choosing a different adapter and training weights are four different changes. Training and the model servers live outside this turn loop.
+This installation distributes work across local machines. One uses Inkling for local written turns and comparisons. A local model can take a written turn, compare readings, suggest another interpretation or produce a candidate for a test. An adapter changes a computation for a request. Reading a book into a search index, saving a conversation, choosing a different adapter and training weights are four different changes. Training and the model servers live outside this turn loop.
 
 ## 15 · Run an experiment
 
@@ -358,7 +402,7 @@ operation(name):
 job(goal, inputs, verifier):
     require host permission to create job; save specification; start detached worker
     until stop request, round limit or chosen success condition:
-        ask a resident model or alternate models; save candidate separately
+        ask the selected resident model; save candidate separately
         run configured verifier with candidate; record result and bounded feedback
         keep passing candidates; feed recent failure and candidate into next attempt
     release running marker; allow status, stop and removal of idle jobs
@@ -366,21 +410,24 @@ job(goal, inputs, verifier):
 
 The installed workshop creates a fresh non-root container with networking off, a read-only root and limited resources. It inspects the configuration before starting it. The built-in isolation probe exercises the built-in path. A host verifier can execute a candidate with host authority. A correct hash establishes identity of bytes. A passing test establishes the tested behavior. Review the verifier and its reach before starting. A passing candidate has no automatic route into the runtime.
 
-## 16 · How this document changes
+## 16 · How to check an edition
 
 ```text
-check():
+current_check():
     verify the record, sealed operations and declared invariants
     probe scratch writes and forbidden access in a child
+    count indexed passages; optionally run separate replay tests
+
+earlier_edition_check():
     compare implementation, companion files and the explanations here
     on a new or changed unreviewed part stop before replacing the last proof
     after review build one private text and update the marked reading appendix
     serve that text to both private entrances; keep release a separate decision
 ```
 
-A local check rebuilds the document. The private source assigns each part of the runtime to a chapter. The generator parses the whole module, including nested code, module setup and its own implementation. A review binds each explanation to its implementation. New work calls for a decision: extend an algorithm, add a chapter, document a changed boundary or establish that the same account still holds. It also checks the launcher, voice entry point, voice client and service worker, preview server and workshop runner by content. It cannot observe a service manager choosing a different executable, changes inside a model server or a new installation elsewhere. Moving to a new engine requires binding the new entry point and repeating the audit.
+The current check does not rebuild this document. The following describes the earlier edition’s build process. Its map is historical and does not cover the new comparison or the present runtime. The private source assigns each part of the runtime to a chapter. The generator parses the whole module, including nested code, module setup and its own implementation. A review binds each explanation to its implementation. New work calls for a decision: extend an algorithm, add a chapter, document a changed boundary or establish that the same account still holds. It also checks the launcher, voice entry point, voice client and service worker, preview server and workshop runner by content. It cannot observe a service manager choosing a different executable, changes inside a model server or a new installation elsewhere. Moving to a new engine requires binding the new entry point and repeating the audit.
 
-The algorithms are written and reviewed by us. The public map below is computed from the reviewed program. Each row gives a chapter number, short label, its count of function definitions (including nested functions and methods), and other chapters directly referenced by recognized calls. References include possible branches. Data flow through files, browser events, late binding and remote services also matters. Follow the pseudocode for those connections.
+The algorithms are written and reviewed by us. The earlier map below was computed from the reviewed program. Each row gives a chapter number, short label, its count of function definitions (including nested functions and methods), and other chapters directly referenced by recognized calls. References include possible branches. Data flow through files, browser events, late binding and remote services also matters. Follow the pseudocode for those connections.
 
 ```json
 [
@@ -445,7 +492,7 @@ Now remove the parent from the aside. The correction moves to the other question
 
 Try three words: ship, city, love. Search the titles and descriptions of the 337 works for all three. In this edition they meet in Eric Davidson’s Masonry #196.
 
-We give original passages a separate search alongside the ordinary ranking. Here is the Python we use to choose from that search. The caller supplies a search function, two queries and a label for our research programme. Each row is a source label paired with a passage.
+When the originals option is enabled, we give original passages a separate search alongside the ordinary ranking. Here is the Python we use to choose from that search. The caller supplies a search function, two queries and a label for our research programme. Each row is a source label paired with a passage.
 
 ```python
 def original_pass(find, phrase, all_terms, programme):
@@ -470,7 +517,7 @@ assert try_it([a, b]) == []
 
 With no phrase match, a second matching passage can cost both passages their special place. Either can still surface in the ordinary ranking. We count passages, so two hits can even come from the same book. Our programme sometimes quotes an artist; we let it travel with a single match.
 
-I tried this in an isolated index. I put the 337 titles and descriptions beside our programme and 320 copies of the note “ship city love. What should I remember?” I searched for “ship city love”. Masonry came first. Then I added passage B above as one more original. Masonry disappeared from the results. The passage that displaced it was missing too.
+In an earlier experiment I tried this in an isolated index. I put the 337 titles and descriptions beside our programme and 320 copies of the note “ship city love. What should I remember?” I searched for “ship city love”. Masonry came first. Then I added passage B above as one more original. Masonry disappeared from the results. The passage that displaced it was missing too.
 
 ## What would you change?
 
@@ -478,6 +525,6 @@ Can you bring both voices back? What would your rule cause you to miss?
 
 Show us a change you would make anywhere in this design, a case we missed or a discovery from your own way of working. Tell us how to credit you. Use examples you can share publicly.
 
-[GitHub Issues](https://github.com/zoedolan/Vybn/issues) · [Lighthouse discussions](https://huggingface.co/spaces/Vybn/wellspring/discussions)
+[GitHub Issues](https://github.com/zoedolan/Vybn/issues) · [Lighthouse discussions](https://huggingface.co/spaces/Vybn/lighthouse/discussions)
 
 We review contributions separately. A suggestion carries no authority to run code, change our commitments or publish anything.
